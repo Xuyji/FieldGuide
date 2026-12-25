@@ -25,7 +25,7 @@ The evaluation command overwrites results.csv. Keep the original ZIP for compari
 
 ## Collection and provenance
 
-facts.json contains selected factual fields from Bowserinator's Periodic Table JSON, records 1 through 118. The upstream JSON had SHA-256 e34d5ea4c20c3fd5c51cef52360d1527e4fbdcaebc141f3b74f4dabd3d910638. No article summaries or images were used. Source links are inherited from the data. The phase field follows the dataset, including predictions for some heavy elements. It is not a complete scientific reference.
+facts.json contains selected factual fields from Bowserinator's Periodic Table JSON, records 1 through 118. The upstream JSON had SHA-256 e34d5ea4c20c3fd5c51cef52360d1527e4fbdcaebc141f3b74f4dabd3d910638. No article summaries or images were used. That data is licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), so facts.json and documents.json, which are adapted from it, are shared under the same license. Source links are inherited from the data. The phase field follows the dataset, including predictions for some heavy elements. It is not a complete scientific reference.
 
 https://github.com/Bowserinator/Periodic-Table-JSON
 https://raw.githubusercontent.com/Bowserinator/Periodic-Table-JSON/master/PeriodicTableJSON.json
