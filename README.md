@@ -1,9 +1,29 @@
 # Field Guide
 A small retrieval-augmented question answering system for the periodic table.
 
+[![Audit](https://github.com/Xuyji/FieldGuide/actions/workflows/audit.yml/badge.svg)](https://github.com/Xuyji/FieldGuide/actions/workflows/audit.yml)
+
+## Results
+
+A small language model (FLAN-T5-small) answered 30 questions with and without a search for the right entry. An answer counts only if it matches exactly.
+
+| Setup | Correct answers | Right entry found first |
+|---|---|---|
+| Model alone | 0 of 30 | no search |
+| With search, lowercase | **26 of 30** | 30 of 30 |
+| With search, short tokens keep case | **26 of 30** | 30 of 30 |
+
+For example, asked "What element has 47 protons?", the model alone says "helium". With the entry for silver in front of it, it says "Silver".
+
+- All four misses happened with the right entry in the prompt, so the search was not the problem. For bromine the model said "gas" although the entry says liquid. One miss is only a matter of form: "period 2" instead of "2".
+- The two searches gave the same answers. These questions are too easy for the search to show a difference.
+- This is a small test with short, uniform entries. It has no control with an unrelated passage.
+
+[REPORT.md](REPORT.md) explains the method, the misses and the limits. [results.csv](results.csv) has all 90 answers.
+
 ## Run the project
 
-Unzip first. Open a terminal in the FieldGuide folder. Python 3.12 on a CPU was used for testing. In Windows PowerShell run
+Clone or download the repository, then open a terminal in its folder. Python 3.12 on a CPU was used for testing. In Windows PowerShell run
 
     python audit.py
     python -m venv .venv
@@ -21,7 +41,7 @@ The tested environment used Python 3.12.1, PyTorch 2.15.0+cpu, Transformers 4.48
 
 The three answers use the same generator. Closed runs without context. Lower uses BM25 after lowercasing. Case keeps short tokens case sensitive. Each retrieval answer shows the local source ID, text and an optional background link. Only the local passage goes into the model. Check the passage before trusting the answer. Limit questions to one element and one of the four properties. An unrelated question can still match common words.
 
-The evaluation command overwrites results.csv. Keep the original ZIP for comparison. Run python audit.py to check saved scores and source texts using only the standard library. An empty gold_rank means no ranked gold passage or no retrieval. questions.csv contains the single relevant document ID and expected answer for each question. The evaluator never sends those labels to the model.
+The evaluation command overwrites results.csv. Run git diff results.csv to compare with the saved run. Run python audit.py to check saved scores and source texts using only the standard library. GitHub runs it on every push. An empty gold_rank means no ranked gold passage or no retrieval. questions.csv contains the single relevant document ID and expected answer for each question. The evaluator never sends those labels to the model.
 
 ## Collection and provenance
 
@@ -30,6 +50,6 @@ facts.json contains selected factual fields from Bowserinator's Periodic Table J
 https://github.com/Bowserinator/Periodic-Table-JSON
 https://raw.githubusercontent.com/Bowserinator/Periodic-Table-JSON/master/PeriodicTableJSON.json
 
-Run python build.py to regenerate documents.json from the included snapshot. To extend this experiment, add fresh questions and judgments before running evaluation. Use a separate test set if tuning prompts. See the report for scoring rules, limitations and references. Model card and license (Apache 2.0)
+Run python build.py to regenerate documents.json from the included snapshot. To extend this experiment, add fresh questions and judgments before running evaluation. Use a separate test set if tuning prompts. See [the report](REPORT.md) for scoring rules, limitations and references. Model card and license (Apache 2.0)
 
 https://huggingface.co/google/flan-t5-small

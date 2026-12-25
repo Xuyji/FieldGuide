@@ -1,0 +1,80 @@
+# Can a small model read the periodic table?
+
+Ask FLAN-T5-small which element has 47 protons and it answers “helium.” Give it a short entry for silver and it answers “Silver.” That change gets at the main question of this project. How much does a small language model gain from looking up one document before it answers?
+
+Across 30 questions, the model went from zero exact matches on its own to 26 with retrieval. The four misses were especially useful because the correct entry was in front of the model every time. They show where an answer can go wrong even after the search succeeds.
+
+## Building the collection
+
+Field Guide uses 118 documents, one per element from hydrogen through oganesson. I chose the periodic table because it lets me ask a question in either direction. Looking up the symbol for tin and working backward from Sn to tin use the same fact, but the search terms are quite different.
+
+The build script takes the name, atomic number, symbol, period and phase from Bowserinator’s Periodic Table JSON [1] and writes four sentences for each element. It keeps a link for further reading. The summaries on the linked pages never enter the model. Here is the entire entry for silver.
+
+> “Silver has atomic number 47. The chemical symbol for Silver is Ag. Silver is in period 5 of the periodic table. The phase of Silver is solid.”
+
+*Document E047 from [documents.json](documents.json)*
+
+## How a question becomes an answer
+
+Field Guide uses retrieval-augmented generation (RAG) [2]. A BM25 search [3] ranks the entries by the words and numbers they share with the question. A rare match like “47” counts more than “element.” The highest-ranked entry goes into the prompt as context. Google’s FLAN-T5-small [4, 5] then generates a short answer on the CPU.
+
+The program attaches the entry’s ID, passage and background link itself. That choice makes the citation easy to check. It tells the reader exactly what the model saw, even when the model contradicts it.
+
+## Testing the effect of retrieval
+
+The test set contains 30 questions about 28 elements. Each question has one expected answer and one relevant document ID. Five questions ask for each of four properties. The other ten give a number or symbol and ask for the element’s name. The search index contains only document text. The answer key stays outside the prompt.
+
+### Three runs per question
+
+The first run used just the question followed by “Short answer:”. The second added the top BM25 entry after lowercasing the search terms and index. The third kept the capitalization of tokens up to two characters long. I wanted to see whether treating In and in as different terms would help with indium. All three runs used the same model, greedy decoding and a limit of 16 new tokens. BM25 used k₁ = 1.5 and b = 0.75.
+
+| Configuration | Exact answers | Hit@1 | MRR |
+| --- | --- | --- | --- |
+| No retrieval | 0/30 (0.0%) | — | — |
+| BM25, lowercase | 26/30 (86.7%) | 30/30 | 1.00 |
+| BM25, short tokens keep case | 26/30 (86.7%) | 30/30 | 1.00 |
+
+*Table 1. All 90 generations appear in [results.csv](results.csv). Dashes mark runs without a search.*
+
+Exact match ignores extra spaces, surrounding punctuation and capitalization, except that chemical symbols must match case. Hit@1 counts questions where the first entry is relevant. Mean reciprocal rank (MRR) averages one divided by the relevant entry’s rank, with zero for a missing entry.
+
+### Where the improvement came from
+
+| Question type | No retrieval | Each BM25 run |
+| --- | --- | --- |
+| Atomic number | 0/5 | 5/5 |
+| Chemical symbol | 0/5 | 4/5 |
+| Period | 0/5 | 4/5 |
+| Phase | 0/5 | 3/5 |
+| Name from number | 0/5 | 5/5 |
+| Name from symbol | 0/5 | 5/5 |
+
+*Table 2. Exact matches by question type. The two retrieval runs gave identical answers.*
+
+Even the lowercase search found indium. Every entry uses “in” once in its period sentence. Indium gets an extra occurrence from its symbol, which breaks the tie. A longer collection with less predictable wording could easily produce a different result.
+
+## What went wrong with four answers?
+
+The most revealing mistake came from a multiple-choice question. Asked whether bromine is a solid, liquid or gas at room temperature, the model returned “gas.” The final sentence of E035 says “The phase of Bromine is liquid.” A reader who checked only the source ID would have missed the contradiction.
+
+### Reading the misses
+
+Antimony (Q9). The model gave “5” for the abbreviation. Five is the period in E051. The number appears in the right document and answers the wrong question. The symbol is Sb.
+
+Neon (Q13). The answer “period 2” conveys the same information as the key “2.” Counting this one response as correct would bring the score to 27/30, or 90%. I kept the original score so the grading rule stayed the same across all three runs.
+
+Argon (Q17). The response was “phase.” That word names the property being asked about. The passage gives its value as “gas.” Along with bromine, this accounts for both errors on the five phase questions.
+
+### How far the results carry
+
+The 86.7 percentage point gain applies to this particular prompt and test set. The closed-book model often repeated “helium” when asked to name an element. A different prompt might give a stronger baseline. The experiment also lacks a control with an unrelated passage, so the effect of adding text alone remains unclear.
+
+These short entries share a sentence pattern, and most questions contain a distinctive lookup term. All have an answer in the collection. A useful next test would mix in questions about properties the entries omit, such as melting point, and measure how often the system correctly declines to answer. For this version, I would check the displayed sentence before using any answer.
+
+## References
+
+- \[1\] Bowserinator. Periodic Table JSON. https://github.com/Bowserinator/Periodic-Table-JSON
+- \[2\] Lewis, P., et al. (2020). Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. NeurIPS. https://arxiv.org/abs/2005.11401
+- \[3\] Robertson, S., & Zaragoza, H. (2009). The Probabilistic Relevance Framework: BM25 and Beyond. Foundations and Trends in Information Retrieval, 3(4), 333–389. https://doi.org/10.1561/1500000019
+- \[4\] Google. FLAN-T5-small model card. https://huggingface.co/google/flan-t5-small
+- \[5\] Chung, H. W., et al. (2022). Scaling Instruction-Finetuned Language Models. https://arxiv.org/abs/2210.11416
