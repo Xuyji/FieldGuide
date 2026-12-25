@@ -11,7 +11,8 @@ from pathlib import Path
 import torch
 from transformers import AutoTokenizer, AutoModelForSeq2SeqLM
 
-from baselines import lookup, wrong_entry
+from baselines import FACTS, lookup, wrong_entry
+from fixes import answerable, correct
 
 ROOT = Path(__file__).resolve().parent
 DOCS = json.loads((ROOT/'documents.json').read_text(encoding='utf8'))
@@ -57,7 +58,13 @@ class Guide:
             path or 'google/flan-t5-small', use_safetensors=True, **opts).eval()
 
     def ask(self, question, mode):
-        ranked = INDEX[mode].rank(question) if mode != 'closed' else []
+        if mode == 'fixed':
+            question = correct(question)
+            ranked = INDEX['lower'].rank(question)
+            if ranked and not answerable(question, FACTS[DOCS.index(ranked[0])]):
+                ranked = []
+        else:
+            ranked = INDEX[mode].rank(question) if mode != 'closed' else []
         if mode != 'closed' and not ranked:
             return 'No matching document.', ranked
         return self.generate(question, ranked[0] if ranked else None), ranked
@@ -118,15 +125,15 @@ def evaluate(guide, questions, results, modes):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('question', nargs='?', default='What is the atomic number of tungsten?')
-    parser.add_argument('--evaluate', action='store_true', help='Regenerate both result files')
+    parser.add_argument('--evaluate', action='store_true', help='Regenerate the result files')
     args = parser.parse_args()
     guide = Guide()
     if args.evaluate:
-        evaluate(guide, 'questions.csv', 'results.csv', MODES+('wrong', 'lookup'))
+        evaluate(guide, 'questions.csv', 'results.csv', MODES+('wrong', 'lookup', 'fixed'))
         print('\nHarder questions')
-        evaluate(guide, 'hard_questions.csv', 'hard_results.csv', MODES+('lookup',))
+        evaluate(guide, 'hard_questions.csv', 'hard_results.csv', MODES+('lookup', 'fixed'))
     else:
-        for mode in MODES:
+        for mode in MODES+('fixed',):
             answer, docs = guide.ask(args.question,mode)
             print(f'\n{mode} | {answer}')
             if docs:
