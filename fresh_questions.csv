@@ -1,0 +1,91 @@
+type,kind,question,answer,gold
+reworded,number,What's the atomic no. of gallium?,31,E031
+reworded,number,How many protons has phosphorus got?,15,E015
+reworded,number,"I forgot the number for osmium, what is it?",76,E076
+reworded,number,Count of protons in an atom of radium?,88,E088
+reworded,number,What is plutonium's place in the table?,94,E094
+reworded,symbol,What's the short form of tellurium?,Te,E052
+reworded,symbol,How is tantalum written in equations?,Ta,E073
+reworded,symbol,Tell me the chemical sign for polonium.,Po,E084
+reworded,symbol,Abbreviation of rubidium?,Rb,E037
+reworded,symbol,What two letters mean thallium?,Tl,E081
+reworded,period,Is yttrium in period 4 or period 5?,5,E039
+reworded,period,Tell me hafnium's period.,6,E072
+reworded,period,Francium is in what row?,7,E087
+reworded,period,Which level of the table holds technetium?,5,E043
+reworded,period,What period would you find ruthenium in?,5,E044
+reworded,phase,What state is rhenium in normally?,solid,E075
+reworded,phase,"Is astatine a solid, a liquid or a gas?",solid,E085
+reworded,phase,"Is chlorine normally a gas, a liquid or a solid?",gas,E017
+reworded,phase,What state would you find krypton in?,gas,E036
+reworded,phase,"At room temperature, what is niobium: solid, liquid or gas?",solid,E041
+reworded,by_number,Which element has 60 protons in its nucleus?,Neodymium,E060
+reworded,by_number,Element 95 is called what?,Americium,E095
+reworded,by_number,What is the 71st element?,Lutetium,E071
+reworded,by_number,Tell me the element whose atomic number equals 89.,Actinium,E089
+reworded,by_number,What's number 97 in the table?,Berkelium,E097
+reworded,by_symbol,What element is Np?,Neptunium,E093
+reworded,by_symbol,What does the symbol Eu mean?,Europium,E063
+reworded,by_symbol,Er stands for which element?,Erbium,E068
+reworded,by_symbol,Which element goes by Dy?,Dysprosium,E066
+reworded,by_symbol,What is La in the periodic table?,Lanthanum,E057
+misspelled,number,What is the atomic number of ion?,26,E026
+misspelled,number,How many protons does a neptunirum atom have?,93,E093
+misspelled,number,What atomic number does sihlicon have?,14,E014
+misspelled,number,What is the atomic number of rhodiuo?,45,E045
+misspelled,number,How many protons are in a hromium nucleus?,24,E024
+misspelled,symbol,What is the chemical symbol for pouonium?,Po,E084
+misspelled,symbol,Which symbol represents txntalum?,Ta,E073
+misspelled,symbol,What is the symbol for iridimu?,Ir,E077
+misspelled,symbol,How is rutherfovrdium abbreviated on the periodic table?,Rf,E104
+misspelled,symbol,What chemical symbol stands for gadoilnium?,Gd,E064
+misspelled,period,Which period is strontiu in?,5,E038
+misspelled,period,What is the period of calicum?,4,E020
+misspelled,period,Which row of the periodic table contains bisvmuth?,6,E083
+misspelled,period,What period does oron belong to?,2,E005
+misspelled,period,In which period is tebium found?,6,E065
+misspelled,phase,What is the phase of lutetiub?,solid,E071
+misspelled,phase,What state of matter is californimu at room temperature?,solid,E098
+misspelled,phase,Is hyfdrogen a solid liquid or gas at room temperature?,gas,E001
+misspelled,phase,What is the physical state of ycopernicium?,liquid,E112
+misspelled,phase,Which phase is listed for silvrer?,solid,E047
+misspelled,number,What is the atomic number of molybdqnum?,42,E042
+misspelled,number,How many protons does a curimu atom have?,96,E096
+misspelled,number,What atomic number does scanium have?,21,E021
+misspelled,number,What is the atomic number of barzium?,56,E056
+misspelled,number,How many protons are in a dubnyium nucleus?,105,E105
+misspelled,symbol,What is the chemical symbol for berylluim?,Be,E004
+misspelled,symbol,Which symbol represents plutosnium?,Pu,E094
+misspelled,symbol,What is the symbol for thoruim?,Th,E090
+misspelled,symbol,How is liahium abbreviated on the periodic table?,Li,E003
+misspelled,symbol,What chemical symbol stands for meitnerum?,Mt,E109
+unanswerable,none,At what temperature does zinc melt?,,
+unanswerable,none,What is the density of aluminium?,,
+unanswerable,none,Who was the first person to isolate potassium?,,
+unanswerable,none,What year was neon found?,,
+unanswerable,none,How heavy is an atom of oxygen?,,
+unanswerable,none,How many electrons are in the outer shell of carbon?,,
+unanswerable,none,Is arsenic dangerous to touch?,,
+unanswerable,none,What group number does sodium belong to?,,
+unanswerable,none,What is the oxidation number of iron in rust?,,
+unanswerable,none,Does helium burn?,,
+unanswerable,none,Which country produces the most lithium?,,
+unanswerable,none,What is titanium dioxide used for?,,
+unanswerable,none,How many isotopes does tin have?,,
+unanswerable,none,What is the price of a gram of palladium?,,
+unanswerable,none,Can you eat calcium?,,
+unanswerable,none,What does sulfur smell like?,,
+unanswerable,none,Is nickel magnetic?,,
+unanswerable,none,What is the mass number of the most common isotope of chlorine?,,
+unanswerable,none,Who named the element curium?,,
+unanswerable,none,In what form is iodine sold in pharmacies?,,
+unanswerable,none,Which element is the best conductor of electricity?,,
+unanswerable,none,Which element has the symbol Qz?,,
+unanswerable,none,What is element number 200?,,
+unanswerable,none,What period does steel belong to?,,
+unanswerable,none,What is the symbol for salt?,,
+unanswerable,none,What is the phase of unobtainium?,,
+unanswerable,none,How tall is Mount Everest?,,
+unanswerable,none,What time is it?,,
+unanswerable,none,Who won the World Cup in 2022?,,
+unanswerable,none,Which bus number goes to the airport?,,
