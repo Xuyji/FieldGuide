@@ -79,11 +79,11 @@ def normalize(s, kind):
     return s if kind == 'symbol' else s.lower()
 
 
-def evaluate(guide):
+def evaluate(guide, questions, results, modes):
     rows = []
-    with (ROOT/'questions.csv').open(encoding='utf8') as f:
+    with (ROOT/questions).open(encoding='utf8') as f:
         for i,item in enumerate(csv.DictReader(f),1):
-            for mode in MODES+('wrong', 'lookup'):
+            for mode in modes:
                 if mode == 'wrong':
                     ranked = [DOCS[wrong_entry(item['gold'], item['kind'])]]
                     output = guide.generate(item['question'], ranked[0])
@@ -94,15 +94,18 @@ def evaluate(guide):
                     output, ranked = guide.ask(item['question'], mode)
                 ids = [d['id'] for d in ranked]
                 rank = ids.index(item['gold'])+1 if item['gold'] in ids else 0
-                hit = normalize(output,item['kind']) == normalize(item['answer'],item['kind'])
+                if item['answer']:
+                    hit = normalize(output,item['kind']) == normalize(item['answer'],item['kind'])
+                else:  # no answer in the collection, so only declining is right
+                    hit = output in ('', 'No matching document.')
                 rows.append(dict(qid=i, **item, mode=mode, prediction=output, exact=int(hit),
                                  source=ids[0] if ids else '', gold_rank=rank or '',
                                  passage=ranked[0]['text'] if ranked else ''))
-    with (ROOT/'results.csv').open('w', newline='', encoding='utf8') as f:
+    with (ROOT/results).open('w', newline='', encoding='utf8') as f:
         writer = csv.DictWriter(f,fieldnames=rows[0].keys())
         writer.writeheader()
         writer.writerows(rows)
-    for mode in MODES+('wrong', 'lookup'):
+    for mode in modes:
         subset = [r for r in rows if r['mode']==mode]
         n = len(subset)
         print(mode, 'EM', sum(r['exact'] for r in subset)/n)
@@ -115,11 +118,13 @@ def evaluate(guide):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('question', nargs='?', default='What is the atomic number of tungsten?')
-    parser.add_argument('--evaluate', action='store_true', help='Regenerate results.csv')
+    parser.add_argument('--evaluate', action='store_true', help='Regenerate both result files')
     args = parser.parse_args()
     guide = Guide()
     if args.evaluate:
-        evaluate(guide)
+        evaluate(guide, 'questions.csv', 'results.csv', MODES+('wrong', 'lookup'))
+        print('\nHarder questions')
+        evaluate(guide, 'hard_questions.csv', 'hard_results.csv', MODES+('lookup',))
     else:
         for mode in MODES:
             answer, docs = guide.ask(args.question,mode)

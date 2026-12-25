@@ -17,13 +17,29 @@ A small language model (FLAN-T5-small) answered 30 questions with and without a 
 
 For example, asked "What element has 47 protons?", the model alone says "helium". With the entry for silver in front of it, it says "Silver".
 
-- **Simple rules beat the model.** For questions this regular, a language model is not needed. I wrote the rules knowing the questions, so other wording could break them.
+- **Simple rules beat the model.** For questions this regular, a language model is not needed. I wrote the rules knowing the questions, and new wording breaks them, as shown below.
 - **The right entry matters, not just more text.** With an unrelated entry the model got nothing right, and 25 times it repeated that entry's answer. It mostly trusts whatever it is given.
 - All four misses with search happened with the right entry in the prompt, so the search was not the problem. For bromine the model said "gas" although the entry says liquid. One miss is only a matter of form: "period 2" instead of "2".
 - Both searches found the right entry first every time and gave the same answers. These questions are too easy for the search to show a difference.
 - This is a small test with short, uniform entries.
 
-[REPORT.md](REPORT.md) explains the method, the misses and the limits. [results.csv](results.csv) has all 150 answers. Report.docx is the first version of the report, without the two comparisons.
+### Harder questions
+
+I wrote 80 more questions and committed them before running anything. The model, the search and the rules stayed the same.
+
+| Question type | Model with search | Fixed rules |
+|---|---|---|
+| New wording | 14 of 30 | 16 of 30 |
+| Misspelled element name | 1 of 20 | 0 of 20 |
+| No answer in the data, so it should decline | 1 of 30 | **28 of 30** |
+
+- **New wording hurts both.** The search still found the right entry for 28 of 30, but the model often misread it.
+- **One typo breaks the search.** It matches whole words, so "oxgyen" finds the entry for hydrogen.
+- **The model almost never declines.** Asked "Is lead poisonous?", it says "no". Nothing in the program tells it that it may decline. The rules usually fail by staying silent, which is safer.
+
+The table shows the lowercase search. The other search scored the same, except for one more misspelled question.
+
+[REPORT.md](REPORT.md) explains the method, the misses and the limits. All answers are in [results.csv](results.csv) and [hard_results.csv](hard_results.csv). Report.docx is the first version of the report, without the comparisons and the harder questions.
 
 ## Run the project
 
@@ -45,7 +61,7 @@ The tested environment used Python 3.12.1, PyTorch 2.15.0+cpu, Transformers 4.48
 
 The three answers use the same generator. Closed runs without context. Lower uses BM25 after lowercasing. Case keeps short tokens case sensitive. Each retrieval answer shows the local source ID, text and an optional background link. The evaluation adds wrong, which gives the model an unrelated entry, and lookup, which answers with the rules in baselines.py and no model. Only the local passage goes into the model. Check the passage before trusting the answer. Limit questions to one element and one of the four properties. An unrelated question can still match common words.
 
-The evaluation command overwrites results.csv. Run git diff results.csv to compare with the saved run. Run python audit.py to check saved scores and source texts using only the standard library. GitHub runs it on every push. An empty gold_rank means no ranked gold passage or no retrieval. questions.csv contains the single relevant document ID and expected answer for each question. The evaluator never sends those labels to the model. It uses them to score answers and to pick the unrelated entries.
+The evaluation command overwrites results.csv and hard_results.csv. Run git diff to compare with the saved run. Run python audit.py to check saved scores and source texts using only the standard library. GitHub runs it on every push. An empty gold_rank means no ranked gold passage or no retrieval. questions.csv contains the single relevant document ID and expected answer for each question. In hard_questions.csv both are empty when the collection has no answer. The evaluator never sends those labels to the model. It uses them to score answers and to pick the unrelated entries.
 
 ## Collection and provenance
 

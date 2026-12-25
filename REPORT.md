@@ -59,7 +59,7 @@ These were added after the first version of this report.
 
 **The wrong entry.** The model got an unrelated entry instead of the right one. The entry is half the table away, and moves on by one until its answer differs from the correct one. The model scored 0/30. In 25 of the 30 cases it repeated the answer in the wrong entry. Asked for the atomic number of oxygen with the entry for holmium, it said “67.” So the gain comes from the right text and not from having more text. It also means that a search error would become a confident wrong answer.
 
-**No model at all.** Fixed rules in [baselines.py](baselines.py) look for an element name, number or symbol in the question and read the answer from facts.json. They scored 30/30, four more than the model with retrieval. I wrote the rules knowing the questions, so this shows how regular the questions are and not how well the rules would handle new wording. For this test set, the language model adds nothing over a lookup.
+**No model at all.** Fixed rules in [baselines.py](baselines.py) look for an element name, number or symbol in the question and read the answer from facts.json. They scored 30/30, four more than the model with retrieval. I wrote the rules knowing the questions, so this shows how regular the questions are and not how well the rules would handle new wording. For this test set, the language model adds nothing over a lookup. The harder questions below test both again.
 
 ## What went wrong with four answers?
 
@@ -73,11 +73,35 @@ Neon (Q13). The answer “period 2” conveys the same information as the key �
 
 Argon (Q17). The response was “phase.” That word names the property being asked about. The passage gives its value as “gas.” Along with bromine, this accounts for both errors on the five phase questions.
 
-### How far the results carry
+## Harder questions
+
+This section was also added later. I wrote 80 new questions and committed them before running anything on them. The model, the prompt, the search and the rules did not change afterwards. An answer still has to match exactly.
+
+- **New wording (30).** Questions about 30 other elements, five per type, such as “What do chemists write for manganese?”
+- **Misspelled (20).** The original questions that name an element, with two neighboring letters of the name swapped.
+- **Unanswerable (30).** Questions the entries cannot answer, such as melting points, elements that do not exist, or the capital of France. Only declining counts as correct. That means “No matching document.” or an empty answer.
+
+| Question type | No retrieval | BM25, lowercase | BM25, short tokens keep case | Fixed rules |
+| --- | --- | --- | --- | --- |
+| New wording | 0/30 | 14/30 | 14/30 | 16/30 |
+| Misspelled | 0/20 | 1/20 | 2/20 | 0/20 |
+| Unanswerable | 1/30 | 1/30 | 1/30 | 28/30 |
+
+*Table 3. All answers appear in [hard_results.csv](hard_results.csv).*
+
+**New wording.** The gap between 14 and 16 is too small to mean much. The search was not the main problem, because it ranked the right entry first for 28 of 30 questions. The model misread it. Asked where calcium falls in the order of the elements, it gave the period, 4, instead of the number, 20. Three of its misses are only a matter of form, such as “Period 3” for “3.” The rules mostly failed by returning nothing: 13 empty answers and one wrong one.
+
+**Misspellings.** BM25 matches whole words, so “oxgyen” matches no entry. The common words in the question then bring up a short entry such as hydrogen, and the model answers for that element. The one or two correct answers came from the wrong entry by luck. The rules returned nothing for all 20.
+
+**Unanswerable questions.** The model with retrieval declined once, for a question that shares no word with the collection. Otherwise it always answered. It said “no” to “Is lead poisonous?” and gave 11, the atomic number, as the atomic mass of sodium. This test is hard on the model, because the prompt never says that it may decline. The rules declined 28 times. They slipped on “Is neon a noble gas?” and on “How do I reset my password?”, where they read “I” as the symbol for iodine.
+
+I wrote the questions, the rules and the program, so a set written by someone else would be a fairer test. The clearest next steps are matching misspelled names and letting the system decline.
+
+## How far the results carry
 
 The 86.7 percentage point gain applies to this particular prompt and test set. The closed-book model often repeated “helium” when asked to name an element. A different prompt might give a stronger baseline.
 
-These short entries share a sentence pattern, and most questions contain a distinctive lookup term. All have an answer in the collection. A useful next test would mix in questions about properties the entries omit, such as melting point, and measure how often the system correctly declines to answer. For this version, I would check the displayed sentence before using any answer.
+These short entries share a sentence pattern, and most questions contain a distinctive lookup term. All of the first 30 have an answer in the collection. The harder questions above drop that condition. For this version, I would check the displayed sentence before using any answer.
 
 ## References
 
