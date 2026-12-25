@@ -1,6 +1,7 @@
 """Audit the bundled data and scores without downloading or loading the model."""
 import json
 import csv
+from baselines import FIELDS, lookup, wrong_entry
 from build import ROOT, build
 
 facts = json.loads((ROOT/'facts.json').read_text())
@@ -11,14 +12,15 @@ with (ROOT/'questions.csv').open() as f:
     qs = list(csv.DictReader(f))
 with (ROOT/'results.csv').open() as f:
     rows = list(csv.DictReader(f))
-assert len(rows) == 3*len(qs)
-fields = dict(by_symbol='name',by_number='name')
+modes = ['closed','lower','case','wrong','lookup']
+assert len(rows) == len(modes)*len(qs)
+copied = 0
 for i,q in enumerate(qs):
     idx = int(q['gold'][1:])-1
-    field = fields.get(q['kind'],q['kind'])
+    field = FIELDS.get(q['kind'],q['kind'])
     assert str(facts[idx][field]).lower()==q['answer'].lower()
-    group = rows[3*i:3*i+3]
-    assert [r['mode'] for r in group]==['closed','lower','case']
+    group = rows[len(modes)*i:len(modes)*(i+1)]
+    assert [r['mode'] for r in group]==modes
     for r in group:
         assert all(r[k]==v for k,v in q.items()) and int(r['qid'])==i+1
         pred = ' '.join(r['prediction'].split()).strip(' .,!?:;')
@@ -29,7 +31,14 @@ for i,q in enumerate(qs):
         elif r['source']:
             assert r['passage']==docs[int(r['source'][1:])-1]['text']
             assert (r['gold_rank']=='1')==(r['source']==q['gold'])
-for j in range(3):
-    subset = rows[j::3]
+        if r['mode']=='wrong':
+            wrong = wrong_entry(q['gold'],q['kind'])
+            assert r['source']==docs[wrong]['id']!=q['gold']
+            copied += pred.lower()==str(facts[wrong][field]).lower()
+        if r['mode']=='lookup':
+            assert (r['prediction'],r['source'])==lookup(q['question'])
+for j in range(len(modes)):
+    subset = rows[j::len(modes)]
     print(subset[0]['mode'],sum(int(r['exact']) for r in subset),'of',len(qs),'exact')
+print('wrong repeated the answer of the wrong entry',copied,'times')
 print('Checked',len(docs),'documents and',len(rows),'predictions.')

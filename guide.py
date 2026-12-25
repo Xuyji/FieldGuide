@@ -11,6 +11,8 @@ from pathlib import Path
 import torch
 from transformers import AutoTokenizer, AutoModelForSeq2SeqLM
 
+from baselines import lookup, wrong_entry
+
 ROOT = Path(__file__).resolve().parent
 DOCS = json.loads((ROOT/'documents.json').read_text(encoding='utf8'))
 MODES = ('closed', 'lower', 'case')
@@ -54,18 +56,21 @@ class Guide:
         self.model = AutoModelForSeq2SeqLM.from_pretrained(
             path or 'google/flan-t5-small', use_safetensors=True, **opts).eval()
 
-    @torch.inference_mode()
     def ask(self, question, mode):
         ranked = INDEX[mode].rank(question) if mode != 'closed' else []
         if mode != 'closed' and not ranked:
             return 'No matching document.', ranked
-        context = 'Context: '+ranked[0]['text']+'\n' if ranked else ''
+        return self.generate(question, ranked[0] if ranked else None), ranked
+
+    @torch.inference_mode()
+    def generate(self, question, doc=None):
+        context = 'Context: '+doc['text']+'\n' if doc else ''
         prompt = f'{context}Question: {question}\nShort answer:'
         inputs = self.tokenizer(prompt, return_tensors='pt')
         if inputs.input_ids.shape[1] > 512:
             raise ValueError('Please enter a shorter question.')
         ids = self.model.generate(**inputs, max_new_tokens=16, do_sample=False, num_beams=1)
-        return self.tokenizer.decode(ids[0], skip_special_tokens=True).strip(), ranked
+        return self.tokenizer.decode(ids[0], skip_special_tokens=True).strip()
 
 
 def normalize(s, kind):
@@ -78,8 +83,15 @@ def evaluate(guide):
     rows = []
     with (ROOT/'questions.csv').open(encoding='utf8') as f:
         for i,item in enumerate(csv.DictReader(f),1):
-            for mode in MODES:
-                output, ranked = guide.ask(item['question'], mode)
+            for mode in MODES+('wrong', 'lookup'):
+                if mode == 'wrong':
+                    ranked = [DOCS[wrong_entry(item['gold'], item['kind'])]]
+                    output = guide.generate(item['question'], ranked[0])
+                elif mode == 'lookup':
+                    output, source = lookup(item['question'])
+                    ranked = [d for d in DOCS if d['id'] == source]
+                else:
+                    output, ranked = guide.ask(item['question'], mode)
                 ids = [d['id'] for d in ranked]
                 rank = ids.index(item['gold'])+1 if item['gold'] in ids else 0
                 hit = normalize(output,item['kind']) == normalize(item['answer'],item['kind'])
@@ -90,11 +102,11 @@ def evaluate(guide):
         writer = csv.DictWriter(f,fieldnames=rows[0].keys())
         writer.writeheader()
         writer.writerows(rows)
-    for mode in MODES:
+    for mode in MODES+('wrong', 'lookup'):
         subset = [r for r in rows if r['mode']==mode]
         n = len(subset)
         print(mode, 'EM', sum(r['exact'] for r in subset)/n)
-        if mode!='closed':
+        if mode in INDEX:
             print('Hit@1', sum(r['gold_rank']==1 for r in subset)/n,
                   'MRR', sum(1/r['gold_rank'] for r in subset if r['gold_rank'])/n,
                   'EM with gold source',sum(r['exact'] and r['gold_rank']==1 for r in subset)/n)

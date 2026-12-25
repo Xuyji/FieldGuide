@@ -2,7 +2,7 @@
 
 Ask FLAN-T5-small which element has 47 protons and it answers “helium.” Give it a short entry for silver and it answers “Silver.” That change gets at the main question of this project. How much does a small language model gain from looking up one document before it answers?
 
-Across 30 questions, the model went from zero exact matches on its own to 26 with retrieval. The four misses were especially useful because the correct entry was in front of the model every time. They show where an answer can go wrong even after the search succeeds.
+Across 30 questions, the model went from zero exact matches on its own to 26 with retrieval. A lookup with fixed rules and no model got all 30. The four misses were especially useful because the correct entry was in front of the model every time. They show where an answer can go wrong even after the search succeeds.
 
 ## Building the collection
 
@@ -34,7 +34,7 @@ The first run used just the question followed by “Short answer:”. The second
 | BM25, lowercase | 26/30 (86.7%) | 30/30 | 1.00 |
 | BM25, short tokens keep case | 26/30 (86.7%) | 30/30 | 1.00 |
 
-*Table 1. All 90 generations appear in [results.csv](results.csv). Dashes mark runs without a search.*
+*Table 1. All answers appear in [results.csv](results.csv). Dashes mark runs without a search.*
 
 Exact match ignores extra spaces, surrounding punctuation and capitalization, except that chemical symbols must match case. Hit@1 counts questions where the first entry is relevant. Mean reciprocal rank (MRR) averages one divided by the relevant entry’s rank, with zero for a missing entry.
 
@@ -53,6 +53,14 @@ Exact match ignores extra spaces, surrounding punctuation and capitalization, ex
 
 Even the lowercase search found indium. Every entry uses “in” once in its period sentence. Indium gets an extra occurrence from its symbol, which breaks the tie. A longer collection with less predictable wording could easily produce a different result.
 
+### Two more comparisons
+
+These were added after the first version of this report.
+
+**The wrong entry.** The model got an unrelated entry instead of the right one. The entry is half the table away, and moves on by one until its answer differs from the correct one. The model scored 0/30. In 25 of the 30 cases it repeated the answer in the wrong entry. Asked for the atomic number of oxygen with the entry for holmium, it said “67.” So the gain comes from the right text and not from having more text. It also means that a search error would become a confident wrong answer.
+
+**No model at all.** Fixed rules in [baselines.py](baselines.py) look for an element name, number or symbol in the question and read the answer from facts.json. They scored 30/30, four more than the model with retrieval. I wrote the rules knowing the questions, so this shows how regular the questions are and not how well the rules would handle new wording. For this test set, the language model adds nothing over a lookup.
+
 ## What went wrong with four answers?
 
 The most revealing mistake came from a multiple-choice question. Asked whether bromine is a solid, liquid or gas at room temperature, the model returned “gas.” The final sentence of E035 says “The phase of Bromine is liquid.” A reader who checked only the source ID would have missed the contradiction.
@@ -67,7 +75,7 @@ Argon (Q17). The response was “phase.” That word names the property being as
 
 ### How far the results carry
 
-The 86.7 percentage point gain applies to this particular prompt and test set. The closed-book model often repeated “helium” when asked to name an element. A different prompt might give a stronger baseline. The experiment also lacks a control with an unrelated passage, so the effect of adding text alone remains unclear.
+The 86.7 percentage point gain applies to this particular prompt and test set. The closed-book model often repeated “helium” when asked to name an element. A different prompt might give a stronger baseline.
 
 These short entries share a sentence pattern, and most questions contain a distinctive lookup term. All have an answer in the collection. A useful next test would mix in questions about properties the entries omit, such as melting point, and measure how often the system correctly declines to answer. For this version, I would check the displayed sentence before using any answer.
 
