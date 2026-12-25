@@ -39,7 +39,22 @@ I wrote 80 more questions and committed them before running anything. The model,
 
 The table shows the lowercase search. The other search scored the same, except for one more misspelled question.
 
-[REPORT.md](REPORT.md) explains the method, the misses and the limits. All answers are in [results.csv](results.csv) and [hard_results.csv](hard_results.csv). Report.docx is the first version of the report, without the comparisons and the harder questions.
+### Two fixes, tested on fresh questions
+
+The program now corrects misspelled element names, and declines when a question names no known element or asks for something the entries do not contain. I designed both fixes on the questions above, froze the code, then wrote 90 new questions and ran them once.
+
+| Question type | Before | With both fixes | Fixed rules, no model |
+|---|---|---|---|
+| New wording | **11 of 30** | 8 of 30 | 21 of 30 |
+| Misspelled, random typos | 2 of 30 | **26 of 30** | 0 of 30 |
+| Should decline | 0 of 30 | **26 of 30** | 27 of 30 |
+| All | 13 of 90 | **60 of 90** | 48 of 90 |
+
+- **Declining has a price.** It refused 7 fair questions with new wording, and 3 of those were answered correctly before.
+- **The language model is now the weakest part.** Given the same spelling correction, the fixed rules get 76 of 90. I calculated that afterwards.
+- **The model cannot judge what it knows.** Asked whether a question could be answered from the entry, it said no every time, so a word list decides instead.
+
+[REPORT.md](REPORT.md) explains the method, the misses and the limits. All answers are in [results.csv](results.csv), [hard_results.csv](hard_results.csv) and [fresh_results.csv](fresh_results.csv). Report.docx is the first version of the report, without the comparisons, the later questions and the fixes.
 
 ## Run the project
 
@@ -59,9 +74,9 @@ The tested environment used Python 3.12.1, PyTorch 2.15.0+cpu, Transformers 4.48
 
 ## Read the output
 
-The three answers use the same generator. Closed runs without context. Lower uses BM25 after lowercasing. Case keeps short tokens case sensitive. Each retrieval answer shows the local source ID, text and an optional background link. The evaluation adds wrong, which gives the model an unrelated entry, and lookup, which answers with the rules in baselines.py and no model. Only the local passage goes into the model. Check the passage before trusting the answer. Limit questions to one element and one of the four properties. An unrelated question can still match common words.
+The four answers use the same generator. Closed runs without context. Lower uses BM25 after lowercasing. Case keeps short tokens case sensitive. Fixed is lower with the spelling correction and the option to decline. Each retrieval answer shows the local source ID, text and an optional background link. The evaluation adds wrong, which gives the model an unrelated entry, and lookup, which answers with the rules in baselines.py and no model. Only the local passage goes into the model. Check the passage before trusting the answer. Limit questions to one element and one of the four properties. An unrelated question can still match common words.
 
-The evaluation command overwrites results.csv and hard_results.csv. Run git diff to compare with the saved run. Run python audit.py to check saved scores and source texts using only the standard library. GitHub runs it on every push. An empty gold_rank means no ranked gold passage or no retrieval. questions.csv contains the single relevant document ID and expected answer for each question. In hard_questions.csv both are empty when the collection has no answer. The evaluator never sends those labels to the model. It uses them to score answers and to pick the unrelated entries.
+The evaluation command overwrites all three result files. Run git diff to compare with the saved run. Run python audit.py to check saved scores and source texts using only the standard library. GitHub runs it on every push. An empty gold_rank means no ranked gold passage or no retrieval. questions.csv contains the single relevant document ID and expected answer for each question. In hard_questions.csv and fresh_questions.csv both are empty when the collection has no answer. The evaluator never sends those labels to the model. It uses them to score answers and to pick the unrelated entries.
 
 ## Collection and provenance
 

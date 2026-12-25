@@ -3,6 +3,7 @@ import json
 import csv
 from baselines import FIELDS, lookup, wrong_entry
 from build import ROOT, build
+from fixes import answerable, correct
 
 facts = json.loads((ROOT/'facts.json').read_text())
 docs = json.loads((ROOT/'documents.json').read_text())
@@ -27,10 +28,10 @@ def audit(questions, results, modes):
         for r in group:
             assert all(r[k]==v for k,v in q.items()) and int(r['qid'])==i+1
             pred = ' '.join(r['prediction'].split()).strip(' .,!?:;')
-            correct = pred==q['answer'] if field=='symbol' else pred.lower()==q['answer'].lower()
+            hit = pred==q['answer'] if field=='symbol' else pred.lower()==q['answer'].lower()
             if not q['answer']:  # only declining is right
-                correct = r['prediction'] in ('','No matching document.')
-            assert int(r['exact'])==correct
+                hit = r['prediction'] in ('','No matching document.')
+            assert int(r['exact'])==hit
             if r['mode']=='closed':
                 assert not (r['source'] or r['passage'] or r['gold_rank'])
             elif r['source']:
@@ -42,6 +43,8 @@ def audit(questions, results, modes):
                 copied += pred.lower()==str(facts[wrong][field]).lower()
             if r['mode']=='lookup':
                 assert (r['prediction'],r['source'])==lookup(q['question'])
+            if r['mode']=='fixed' and r['source']:
+                assert answerable(correct(q['question']),facts[int(r['source'][1:])-1])
     for j in range(len(modes)):
         subset = rows[j::len(modes)]
         for t in dict.fromkeys(r.get('type') for r in subset):
@@ -52,7 +55,16 @@ def audit(questions, results, modes):
     return len(rows)
 
 
-n = audit('questions.csv','results.csv',['closed','lower','case','wrong','lookup'])
+n = audit('questions.csv','results.csv',['closed','lower','case','wrong','lookup','fixed'])
 print('\nHarder questions')
-n += audit('hard_questions.csv','hard_results.csv',['closed','lower','case','lookup'])
+n += audit('hard_questions.csv','hard_results.csv',['closed','lower','case','lookup','fixed'])
+print('\nFresh questions')
+n += audit('fresh_questions.csv','fresh_results.csv',['closed','lower','case','lookup','fixed'])
+with (ROOT/'fresh_questions.csv').open(encoding='utf8') as f:
+    qs = list(csv.DictReader(f))
+right = 0
+for q in qs:
+    answer = lookup(correct(q['question']))[0]
+    right += answer==q['answer'] if q['kind']=='symbol' else answer.lower()==q['answer'].lower()
+print('lookup after correcting the spelling',right,'of',len(qs),'correct')
 print('Checked',len(docs),'documents and',n,'predictions.')

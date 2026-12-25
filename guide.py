@@ -132,6 +132,8 @@ if __name__ == '__main__':
         evaluate(guide, 'questions.csv', 'results.csv', MODES+('wrong', 'lookup', 'fixed'))
         print('\nHarder questions')
         evaluate(guide, 'hard_questions.csv', 'hard_results.csv', MODES+('lookup', 'fixed'))
+        print('\nFresh questions')
+        evaluate(guide, 'fresh_questions.csv', 'fresh_results.csv', MODES+('lookup', 'fixed'))
     else:
         for mode in MODES+('fixed',):
             answer, docs = guide.ask(args.question,mode)

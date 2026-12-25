@@ -97,6 +97,33 @@ This section was also added later. I wrote 80 new questions and committed them b
 
 I wrote the questions, the rules and the program, so a set written by someone else would be a fairer test. The clearest next steps are matching misspelled names and letting the system decline.
 
+## Two fixes
+
+This section came last. The 80 harder questions served as practice material for both fixes in [fixes.py](fixes.py).
+
+**Misspelled names.** The program lists the likely misspellings of each element name and replaces them before searching. It covers two swapped letters, and for names of six or more letters also one missing, wrong or added letter. Short names get less help, because their misspellings are often real words, such as cold for gold.
+
+**Declining.** I first asked the model itself whether an entry could answer the question. It said no for every question, including the ones it answered correctly. So a rule decides. The question must identify an element that has an entry. If it names the element, it must also use a word that asks for one of the four properties. Otherwise the program answers “No matching document.”
+
+**The test.** I committed the code, then wrote and committed 90 new questions, and ran them once. Thirty use new wording, thirty have one random typo in an element name, and thirty have no answer in the collection.
+
+| Question type | BM25, lowercase | With both fixes | Fixed rules |
+| --- | --- | --- | --- |
+| New wording | 11/30 | 8/30 | 21/30 |
+| Misspelled | 2/30 | 26/30 | 0/30 |
+| Unanswerable | 0/30 | 26/30 | 27/30 |
+| All | 13/90 | 60/90 | 48/90 |
+
+*Table 4. All answers appear in [fresh_results.csv](fresh_results.csv).*
+
+**What got better.** Of the four misspelled questions that still failed, two had a name the program could not repair (“ion” and “oron”). In the other two the name was repaired and the model answered badly.
+
+**What got worse.** The program declined 7 of the 30 questions with new wording, and 3 of them had been right before. My word list has “symbol” but not “sign,” so “Tell me the chemical sign for polonium” is refused. “What's number 97 in the table?” fails for another reason. The search reads the “s” in “What's” as the symbol for sulfur. I left both as they are, because changing them now would spoil the test.
+
+**What still gets through.** Four unanswerable questions got an answer. For the oxidation number of iron it gave 26, because “number” is on the list.
+
+**Is the model worth it?** Not here. With the same spelling correction, the fixed rules answer 76 of the 90 questions, against 60 for the full system. I calculated that after the test. The model often misreads a correct entry, above all when a question lists the choices, as in “solid, liquid or gas.”
+
 ## How far the results carry
 
 The 86.7 percentage point gain applies to this particular prompt and test set. The closed-book model often repeated “helium” when asked to name an element. A different prompt might give a stronger baseline.

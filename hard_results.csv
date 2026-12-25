@@ -3,319 +3,399 @@ qid,type,kind,question,answer,gold,mode,prediction,exact,source,gold_rank,passag
 1,reworded,number,Where does calcium fall in the numbered order of the elements?,20,E020,lower,4,0,E020,1,Calcium has atomic number 20. The chemical symbol for Calcium is Ca. Calcium is in period 4 of the periodic table. The phase of Calcium is solid.
 1,reworded,number,Where does calcium fall in the numbered order of the elements?,20,E020,case,4,0,E020,1,Calcium has atomic number 20. The chemical symbol for Calcium is Ca. Calcium is in period 4 of the periodic table. The phase of Calcium is solid.
 1,reworded,number,Where does calcium fall in the numbered order of the elements?,20,E020,lookup,,0,,,
+1,reworded,number,Where does calcium fall in the numbered order of the elements?,20,E020,fixed,4,0,E020,1,Calcium has atomic number 20. The chemical symbol for Calcium is Ca. Calcium is in period 4 of the periodic table. The phase of Calcium is solid.
 2,reworded,number,"How large is the positive charge of a nickel nucleus, counted in protons?",28,E028,closed,a nickel nucleus,0,,,
 2,reworded,number,"How large is the positive charge of a nickel nucleus, counted in protons?",28,E028,lower,28,1,E028,1,Nickel has atomic number 28. The chemical symbol for Nickel is Ni. Nickel is in period 4 of the periodic table. The phase of Nickel is solid.
 2,reworded,number,"How large is the positive charge of a nickel nucleus, counted in protons?",28,E028,case,28,1,E028,1,Nickel has atomic number 28. The chemical symbol for Nickel is Ni. Nickel is in period 4 of the periodic table. The phase of Nickel is solid.
 2,reworded,number,"How large is the positive charge of a nickel nucleus, counted in protons?",28,E028,lookup,28,1,E028,1,Nickel has atomic number 28. The chemical symbol for Nickel is Ni. Nickel is in period 4 of the periodic table. The phase of Nickel is solid.
+2,reworded,number,"How large is the positive charge of a nickel nucleus, counted in protons?",28,E028,fixed,28,1,E028,1,Nickel has atomic number 28. The chemical symbol for Nickel is Ni. Nickel is in period 4 of the periodic table. The phase of Nickel is solid.
 3,reworded,number,Give me the Z value of uranium.,92,E092,closed,,0,,,
 3,reworded,number,Give me the Z value of uranium.,92,E092,lower,92,1,E092,1,Uranium has atomic number 92. The chemical symbol for Uranium is U. Uranium is in period 7 of the periodic table. The phase of Uranium is solid.
 3,reworded,number,Give me the Z value of uranium.,92,E092,case,92,1,E092,1,Uranium has atomic number 92. The chemical symbol for Uranium is U. Uranium is in period 7 of the periodic table. The phase of Uranium is solid.
 3,reworded,number,Give me the Z value of uranium.,92,E092,lookup,,0,,,
+3,reworded,number,Give me the Z value of uranium.,92,E092,fixed,92,1,E092,1,Uranium has atomic number 92. The chemical symbol for Uranium is U. Uranium is in period 7 of the periodic table. The phase of Uranium is solid.
 4,reworded,number,Chlorine sits at which position in the periodic table?,17,E017,closed,atops,0,,,
 4,reworded,number,Chlorine sits at which position in the periodic table?,17,E017,lower,3,0,E017,1,Chlorine has atomic number 17. The chemical symbol for Chlorine is Cl. Chlorine is in period 3 of the periodic table. The phase of Chlorine is gas.
 4,reworded,number,Chlorine sits at which position in the periodic table?,17,E017,case,3,0,E017,1,Chlorine has atomic number 17. The chemical symbol for Chlorine is Cl. Chlorine is in period 3 of the periodic table. The phase of Chlorine is gas.
 4,reworded,number,Chlorine sits at which position in the periodic table?,17,E017,lookup,,0,,,
+4,reworded,number,Chlorine sits at which position in the periodic table?,17,E017,fixed,3,0,E017,1,Chlorine has atomic number 17. The chemical symbol for Chlorine is Cl. Chlorine is in period 3 of the periodic table. The phase of Chlorine is gas.
 5,reworded,number,"If I count up from hydrogen, which number is cobalt?",27,E027,closed,0,0,,,
 5,reworded,number,"If I count up from hydrogen, which number is cobalt?",27,E027,lower,1,0,E001,2,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 5,reworded,number,"If I count up from hydrogen, which number is cobalt?",27,E027,case,1,0,E001,2,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 5,reworded,number,"If I count up from hydrogen, which number is cobalt?",27,E027,lookup,1,0,E001,,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
+5,reworded,number,"If I count up from hydrogen, which number is cobalt?",27,E027,fixed,1,0,E001,2,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 6,reworded,symbol,What do chemists write for manganese?,Mn,E025,closed,manganese,0,,,
 6,reworded,symbol,What do chemists write for manganese?,Mn,E025,lower,Mn,1,E025,1,Manganese has atomic number 25. The chemical symbol for Manganese is Mn. Manganese is in period 4 of the periodic table. The phase of Manganese is solid.
 6,reworded,symbol,What do chemists write for manganese?,Mn,E025,case,Mn,1,E025,1,Manganese has atomic number 25. The chemical symbol for Manganese is Mn. Manganese is in period 4 of the periodic table. The phase of Manganese is solid.
 6,reworded,symbol,What do chemists write for manganese?,Mn,E025,lookup,,0,,,
+6,reworded,symbol,What do chemists write for manganese?,Mn,E025,fixed,Mn,1,E025,1,Manganese has atomic number 25. The chemical symbol for Manganese is Mn. Manganese is in period 4 of the periodic table. The phase of Manganese is solid.
 7,reworded,symbol,How would you shorten silicon in a chemical formula?,Si,E014,closed,a sandpaper,0,,,
 7,reworded,symbol,How would you shorten silicon in a chemical formula?,Si,E014,lower,a).,0,E014,1,Silicon has atomic number 14. The chemical symbol for Silicon is Si. Silicon is in period 3 of the periodic table. The phase of Silicon is solid.
 7,reworded,symbol,How would you shorten silicon in a chemical formula?,Si,E014,case,a).,0,E014,1,Silicon has atomic number 14. The chemical symbol for Silicon is Si. Silicon is in period 3 of the periodic table. The phase of Silicon is solid.
 7,reworded,symbol,How would you shorten silicon in a chemical formula?,Si,E014,lookup,,0,,,
+7,reworded,symbol,How would you shorten silicon in a chemical formula?,Si,E014,fixed,a).,0,E014,1,Silicon has atomic number 14. The chemical symbol for Silicon is Si. Silicon is in period 3 of the periodic table. The phase of Silicon is solid.
 8,reworded,symbol,Which letters stand for cadmium?,Cd,E048,closed,cadmium,0,,,
 8,reworded,symbol,Which letters stand for cadmium?,Cd,E048,lower,d,0,E048,1,Cadmium has atomic number 48. The chemical symbol for Cadmium is Cd. Cadmium is in period 5 of the periodic table. The phase of Cadmium is solid.
 8,reworded,symbol,Which letters stand for cadmium?,Cd,E048,case,d,0,E048,1,Cadmium has atomic number 48. The chemical symbol for Cadmium is Cd. Cadmium is in period 5 of the periodic table. The phase of Cadmium is solid.
 8,reworded,symbol,Which letters stand for cadmium?,Cd,E048,lookup,,0,,,
+8,reworded,symbol,Which letters stand for cadmium?,Cd,E048,fixed,d,0,E048,1,Cadmium has atomic number 48. The chemical symbol for Cadmium is Cd. Cadmium is in period 5 of the periodic table. The phase of Cadmium is solid.
 9,reworded,symbol,I need the one or two letter code for barium.,Ba,E056,closed,i need one or two letter code for barium,0,,,
 9,reworded,symbol,I need the one or two letter code for barium.,Ba,E056,lower,6,0,E056,1,Barium has atomic number 56. The chemical symbol for Barium is Ba. Barium is in period 6 of the periodic table. The phase of Barium is solid.
 9,reworded,symbol,I need the one or two letter code for barium.,Ba,E056,case,6,0,E056,1,Barium has atomic number 56. The chemical symbol for Barium is Ba. Barium is in period 6 of the periodic table. The phase of Barium is solid.
 9,reworded,symbol,I need the one or two letter code for barium.,Ba,E056,lookup,,0,,,
+9,reworded,symbol,I need the one or two letter code for barium.,Ba,E056,fixed,6,0,E056,1,Barium has atomic number 56. The chemical symbol for Barium is Ba. Barium is in period 6 of the periodic table. The phase of Barium is solid.
 10,reworded,symbol,What is the abbreviation for strontium?,Sr,E038,closed,sturgeon,0,,,
 10,reworded,symbol,What is the abbreviation for strontium?,Sr,E038,lower,Sr. Strontium,0,E038,1,Strontium has atomic number 38. The chemical symbol for Strontium is Sr. Strontium is in period 5 of the periodic table. The phase of Strontium is solid.
 10,reworded,symbol,What is the abbreviation for strontium?,Sr,E038,case,Sr. Strontium,0,E038,1,Strontium has atomic number 38. The chemical symbol for Strontium is Sr. Strontium is in period 5 of the periodic table. The phase of Strontium is solid.
 10,reworded,symbol,What is the abbreviation for strontium?,Sr,E038,lookup,,0,,,
+10,reworded,symbol,What is the abbreviation for strontium?,Sr,E038,fixed,Sr. Strontium,0,E038,1,Strontium has atomic number 38. The chemical symbol for Strontium is Sr. Strontium is in period 5 of the periodic table. The phase of Strontium is solid.
 11,reworded,period,Which horizontal line of the table is aluminium on?,3,E013,closed,axis,0,,,
 11,reworded,period,Which horizontal line of the table is aluminium on?,3,E013,lower,Period 3,0,E013,1,Aluminium has atomic number 13. The chemical symbol for Aluminium is Al. Aluminium is in period 3 of the periodic table. The phase of Aluminium is solid.
 11,reworded,period,Which horizontal line of the table is aluminium on?,3,E013,case,Period 3,0,E013,1,Aluminium has atomic number 13. The chemical symbol for Aluminium is Al. Aluminium is in period 3 of the periodic table. The phase of Aluminium is solid.
 11,reworded,period,Which horizontal line of the table is aluminium on?,3,E013,lookup,,0,,,
+11,reworded,period,Which horizontal line of the table is aluminium on?,3,E013,fixed,Period 3,0,E013,1,Aluminium has atomic number 13. The chemical symbol for Aluminium is Al. Aluminium is in period 3 of the periodic table. The phase of Aluminium is solid.
 12,reworded,period,How many rows down is cesium?,6,E055,closed,ten,0,,,
 12,reworded,period,How many rows down is cesium?,6,E055,lower,3,0,E055,1,Cesium has atomic number 55. The chemical symbol for Cesium is Cs. Cesium is in period 6 of the periodic table. The phase of Cesium is solid.
 12,reworded,period,How many rows down is cesium?,6,E055,case,3,0,E055,1,Cesium has atomic number 55. The chemical symbol for Cesium is Cs. Cesium is in period 6 of the periodic table. The phase of Cesium is solid.
 12,reworded,period,How many rows down is cesium?,6,E055,lookup,,0,,,
+12,reworded,period,How many rows down is cesium?,6,E055,fixed,3,0,E055,1,Cesium has atomic number 55. The chemical symbol for Cesium is Cs. Cesium is in period 6 of the periodic table. The phase of Cesium is solid.
 13,reworded,period,Radon belongs to which period?,6,E086,closed,astrophysics,0,,,
 13,reworded,period,Radon belongs to which period?,6,E086,lower,6,1,E086,1,Radon has atomic number 86. The chemical symbol for Radon is Rn. Radon is in period 6 of the periodic table. The phase of Radon is gas.
 13,reworded,period,Radon belongs to which period?,6,E086,case,6,1,E086,1,Radon has atomic number 86. The chemical symbol for Radon is Rn. Radon is in period 6 of the periodic table. The phase of Radon is gas.
 13,reworded,period,Radon belongs to which period?,6,E086,lookup,6,1,E086,1,Radon has atomic number 86. The chemical symbol for Radon is Rn. Radon is in period 6 of the periodic table. The phase of Radon is gas.
+13,reworded,period,Radon belongs to which period?,6,E086,fixed,6,1,E086,1,Radon has atomic number 86. The chemical symbol for Radon is Rn. Radon is in period 6 of the periodic table. The phase of Radon is gas.
 14,reworded,period,What row would I look in to find lithium?,2,E003,closed,a row,0,,,
 14,reworded,period,What row would I look in to find lithium?,2,E003,lower,Period 2,0,E003,1,Lithium has atomic number 3. The chemical symbol for Lithium is Li. Lithium is in period 2 of the periodic table. The phase of Lithium is solid.
 14,reworded,period,What row would I look in to find lithium?,2,E003,case,Period 2,0,E003,1,Lithium has atomic number 3. The chemical symbol for Lithium is Li. Lithium is in period 2 of the periodic table. The phase of Lithium is solid.
 14,reworded,period,What row would I look in to find lithium?,2,E003,lookup,2,1,E003,1,Lithium has atomic number 3. The chemical symbol for Lithium is Li. Lithium is in period 2 of the periodic table. The phase of Lithium is solid.
+14,reworded,period,What row would I look in to find lithium?,2,E003,fixed,Period 2,0,E003,1,Lithium has atomic number 3. The chemical symbol for Lithium is Li. Lithium is in period 2 of the periodic table. The phase of Lithium is solid.
 15,reworded,period,Which period has selenium in it?,4,E034,closed,sulphuric acid,0,,,
 15,reworded,period,Which period has selenium in it?,4,E034,lower,4,1,E034,1,Selenium has atomic number 34. The chemical symbol for Selenium is Se. Selenium is in period 4 of the periodic table. The phase of Selenium is solid.
 15,reworded,period,Which period has selenium in it?,4,E034,case,4,1,E034,1,Selenium has atomic number 34. The chemical symbol for Selenium is Se. Selenium is in period 4 of the periodic table. The phase of Selenium is solid.
 15,reworded,period,Which period has selenium in it?,4,E034,lookup,4,1,E034,1,Selenium has atomic number 34. The chemical symbol for Selenium is Se. Selenium is in period 4 of the periodic table. The phase of Selenium is solid.
+15,reworded,period,Which period has selenium in it?,4,E034,fixed,4,1,E034,1,Selenium has atomic number 34. The chemical symbol for Selenium is Se. Selenium is in period 4 of the periodic table. The phase of Selenium is solid.
 16,reworded,phase,"Would a sample of nitrogen at room temperature be a solid, a liquid or a gas?",gas,E007,closed,liquid,0,,,
 16,reworded,phase,"Would a sample of nitrogen at room temperature be a solid, a liquid or a gas?",gas,E007,lower,liquid,0,E007,1,Nitrogen has atomic number 7. The chemical symbol for Nitrogen is N. Nitrogen is in period 2 of the periodic table. The phase of Nitrogen is gas.
 16,reworded,phase,"Would a sample of nitrogen at room temperature be a solid, a liquid or a gas?",gas,E007,case,liquid,0,E007,1,Nitrogen has atomic number 7. The chemical symbol for Nitrogen is N. Nitrogen is in period 2 of the periodic table. The phase of Nitrogen is gas.
 16,reworded,phase,"Would a sample of nitrogen at room temperature be a solid, a liquid or a gas?",gas,E007,lookup,Gas,1,E007,1,Nitrogen has atomic number 7. The chemical symbol for Nitrogen is N. Nitrogen is in period 2 of the periodic table. The phase of Nitrogen is gas.
+16,reworded,phase,"Would a sample of nitrogen at room temperature be a solid, a liquid or a gas?",gas,E007,fixed,liquid,0,E007,1,Nitrogen has atomic number 7. The chemical symbol for Nitrogen is N. Nitrogen is in period 2 of the periodic table. The phase of Nitrogen is gas.
 17,reworded,phase,In what form does sulfur exist under normal conditions?,solid,E016,closed,sulphuric,0,,,
 17,reworded,phase,In what form does sulfur exist under normal conditions?,solid,E016,lower,solid,1,E016,1,Sulfur has atomic number 16. The chemical symbol for Sulfur is S. Sulfur is in period 3 of the periodic table. The phase of Sulfur is solid.
 17,reworded,phase,In what form does sulfur exist under normal conditions?,solid,E016,case,solid,1,E016,1,Sulfur has atomic number 16. The chemical symbol for Sulfur is S. Sulfur is in period 3 of the periodic table. The phase of Sulfur is solid.
 17,reworded,phase,In what form does sulfur exist under normal conditions?,solid,E016,lookup,,0,,,
+17,reworded,phase,In what form does sulfur exist under normal conditions?,solid,E016,fixed,solid,1,E016,1,Sulfur has atomic number 16. The chemical symbol for Sulfur is S. Sulfur is in period 3 of the periodic table. The phase of Sulfur is solid.
 18,reworded,phase,"Is fluorine gaseous, liquid or solid?",gas,E009,closed,liquid,0,,,
 18,reworded,phase,"Is fluorine gaseous, liquid or solid?",gas,E009,lower,solid,0,E009,1,Fluorine has atomic number 9. The chemical symbol for Fluorine is F. Fluorine is in period 2 of the periodic table. The phase of Fluorine is gas.
 18,reworded,phase,"Is fluorine gaseous, liquid or solid?",gas,E009,case,solid,0,E009,1,Fluorine has atomic number 9. The chemical symbol for Fluorine is F. Fluorine is in period 2 of the periodic table. The phase of Fluorine is gas.
 18,reworded,phase,"Is fluorine gaseous, liquid or solid?",gas,E009,lookup,Gas,1,E009,1,Fluorine has atomic number 9. The chemical symbol for Fluorine is F. Fluorine is in period 2 of the periodic table. The phase of Fluorine is gas.
+18,reworded,phase,"Is fluorine gaseous, liquid or solid?",gas,E009,fixed,solid,0,E009,1,Fluorine has atomic number 9. The chemical symbol for Fluorine is F. Fluorine is in period 2 of the periodic table. The phase of Fluorine is gas.
 19,reworded,phase,"Does carbon come as a solid, liquid or gas?",solid,E006,closed,gas,0,,,
 19,reworded,phase,"Does carbon come as a solid, liquid or gas?",solid,E006,lower,gas,0,E006,1,Carbon has atomic number 6. The chemical symbol for Carbon is C. Carbon is in period 2 of the periodic table. The phase of Carbon is solid.
 19,reworded,phase,"Does carbon come as a solid, liquid or gas?",solid,E006,case,gas,0,E006,1,Carbon has atomic number 6. The chemical symbol for Carbon is C. Carbon is in period 2 of the periodic table. The phase of Carbon is solid.
 19,reworded,phase,"Does carbon come as a solid, liquid or gas?",solid,E006,lookup,Solid,1,E006,1,Carbon has atomic number 6. The chemical symbol for Carbon is C. Carbon is in period 2 of the periodic table. The phase of Carbon is solid.
+19,reworded,phase,"Does carbon come as a solid, liquid or gas?",solid,E006,fixed,gas,0,E006,1,Carbon has atomic number 6. The chemical symbol for Carbon is C. Carbon is in period 2 of the periodic table. The phase of Carbon is solid.
 20,reworded,phase,Under normal conditions is hydrogen a gas or a liquid?,gas,E001,closed,liquid,0,,,
 20,reworded,phase,Under normal conditions is hydrogen a gas or a liquid?,gas,E001,lower,gas,1,E001,1,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 20,reworded,phase,Under normal conditions is hydrogen a gas or a liquid?,gas,E001,case,gas,1,E001,1,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 20,reworded,phase,Under normal conditions is hydrogen a gas or a liquid?,gas,E001,lookup,Gas,1,E001,1,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
+20,reworded,phase,Under normal conditions is hydrogen a gas or a liquid?,gas,E001,fixed,gas,1,E001,1,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 21,reworded,by_number,Which element is 42nd in the periodic table?,Molybdenum,E042,closed,helium,0,,,
 21,reworded,by_number,Which element is 42nd in the periodic table?,Molybdenum,E042,lower,Molybdenum,1,E042,1,Molybdenum has atomic number 42. The chemical symbol for Molybdenum is Mo. Molybdenum is in period 5 of the periodic table. The phase of Molybdenum is solid.
 21,reworded,by_number,Which element is 42nd in the periodic table?,Molybdenum,E042,case,Molybdenum,1,E042,1,Molybdenum has atomic number 42. The chemical symbol for Molybdenum is Mo. Molybdenum is in period 5 of the periodic table. The phase of Molybdenum is solid.
 21,reworded,by_number,Which element is 42nd in the periodic table?,Molybdenum,E042,lookup,Molybdenum,1,E042,1,Molybdenum has atomic number 42. The chemical symbol for Molybdenum is Mo. Molybdenum is in period 5 of the periodic table. The phase of Molybdenum is solid.
+21,reworded,by_number,Which element is 42nd in the periodic table?,Molybdenum,E042,fixed,Molybdenum,1,E042,1,Molybdenum has atomic number 42. The chemical symbol for Molybdenum is Mo. Molybdenum is in period 5 of the periodic table. The phase of Molybdenum is solid.
 22,reworded,by_number,A nucleus with 24 protons belongs to what?,Chromium,E024,closed,a nucleus,0,,,
 22,reworded,by_number,A nucleus with 24 protons belongs to what?,Chromium,E024,lower,Chromium,1,E024,1,Chromium has atomic number 24. The chemical symbol for Chromium is Cr. Chromium is in period 4 of the periodic table. The phase of Chromium is solid.
 22,reworded,by_number,A nucleus with 24 protons belongs to what?,Chromium,E024,case,Chromium,1,E024,1,Chromium has atomic number 24. The chemical symbol for Chromium is Cr. Chromium is in period 4 of the periodic table. The phase of Chromium is solid.
 22,reworded,by_number,A nucleus with 24 protons belongs to what?,Chromium,E024,lookup,Chromium,1,E024,1,Chromium has atomic number 24. The chemical symbol for Chromium is Cr. Chromium is in period 4 of the periodic table. The phase of Chromium is solid.
+22,reworded,by_number,A nucleus with 24 protons belongs to what?,Chromium,E024,fixed,Chromium,1,E024,1,Chromium has atomic number 24. The chemical symbol for Chromium is Cr. Chromium is in period 4 of the periodic table. The phase of Chromium is solid.
 23,reworded,by_number,What do you get with ninety protons?,Thorium,E090,closed,a saline,0,,,
 23,reworded,by_number,What do you get with ninety protons?,Thorium,E090,lower,No matching document.,0,,,
 23,reworded,by_number,What do you get with ninety protons?,Thorium,E090,case,No matching document.,0,,,
 23,reworded,by_number,What do you get with ninety protons?,Thorium,E090,lookup,,0,,,
+23,reworded,by_number,What do you get with ninety protons?,Thorium,E090,fixed,No matching document.,0,,,
 24,reworded,by_number,Name element number 77.,Iridium,E077,closed,77,0,,,
 24,reworded,by_number,Name element number 77.,Iridium,E077,lower,Iridium,1,E077,1,Iridium has atomic number 77. The chemical symbol for Iridium is Ir. Iridium is in period 6 of the periodic table. The phase of Iridium is solid.
 24,reworded,by_number,Name element number 77.,Iridium,E077,case,Iridium,1,E077,1,Iridium has atomic number 77. The chemical symbol for Iridium is Ir. Iridium is in period 6 of the periodic table. The phase of Iridium is solid.
 24,reworded,by_number,Name element number 77.,Iridium,E077,lookup,Iridium,1,E077,1,Iridium has atomic number 77. The chemical symbol for Iridium is Ir. Iridium is in period 6 of the periodic table. The phase of Iridium is solid.
+24,reworded,by_number,Name element number 77.,Iridium,E077,fixed,Iridium,1,E077,1,Iridium has atomic number 77. The chemical symbol for Iridium is Ir. Iridium is in period 6 of the periodic table. The phase of Iridium is solid.
 25,reworded,by_number,Z is 45. Which element is that?,Rhodium,E045,closed,atoms,0,,,
 25,reworded,by_number,Z is 45. Which element is that?,Rhodium,E045,lower,Rhodium,1,E045,1,Rhodium has atomic number 45. The chemical symbol for Rhodium is Rh. Rhodium is in period 5 of the periodic table. The phase of Rhodium is solid.
 25,reworded,by_number,Z is 45. Which element is that?,Rhodium,E045,case,Rhodium,1,E045,1,Rhodium has atomic number 45. The chemical symbol for Rhodium is Rh. Rhodium is in period 5 of the periodic table. The phase of Rhodium is solid.
 25,reworded,by_number,Z is 45. Which element is that?,Rhodium,E045,lookup,Rhodium,1,E045,1,Rhodium has atomic number 45. The chemical symbol for Rhodium is Rh. Rhodium is in period 5 of the periodic table. The phase of Rhodium is solid.
+25,reworded,by_number,Z is 45. Which element is that?,Rhodium,E045,fixed,Rhodium,1,E045,1,Rhodium has atomic number 45. The chemical symbol for Rhodium is Rh. Rhodium is in period 5 of the periodic table. The phase of Rhodium is solid.
 26,reworded,by_symbol,What is Be short for?,Beryllium,E004,closed,a sex,0,,,
 26,reworded,by_symbol,What is Be short for?,Beryllium,E004,lower,Beryllium,1,E004,1,Beryllium has atomic number 4. The chemical symbol for Beryllium is Be. Beryllium is in period 2 of the periodic table. The phase of Beryllium is solid.
 26,reworded,by_symbol,What is Be short for?,Beryllium,E004,case,Beryllium,1,E004,1,Beryllium has atomic number 4. The chemical symbol for Beryllium is Be. Beryllium is in period 2 of the periodic table. The phase of Beryllium is solid.
 26,reworded,by_symbol,What is Be short for?,Beryllium,E004,lookup,Beryllium,1,E004,1,Beryllium has atomic number 4. The chemical symbol for Beryllium is Be. Beryllium is in period 2 of the periodic table. The phase of Beryllium is solid.
+26,reworded,by_symbol,What is Be short for?,Beryllium,E004,fixed,Beryllium,1,E004,1,Beryllium has atomic number 4. The chemical symbol for Beryllium is Be. Beryllium is in period 2 of the periodic table. The phase of Beryllium is solid.
 27,reworded,by_symbol,Pd is written on a label. Which metal is it?,Palladium,E046,closed,metal,0,,,
 27,reworded,by_symbol,Pd is written on a label. Which metal is it?,Palladium,E046,lower,iv.,0,E046,1,Palladium has atomic number 46. The chemical symbol for Palladium is Pd. Palladium is in period 5 of the periodic table. The phase of Palladium is solid.
 27,reworded,by_symbol,Pd is written on a label. Which metal is it?,Palladium,E046,case,iv.,0,E046,1,Palladium has atomic number 46. The chemical symbol for Palladium is Pd. Palladium is in period 5 of the periodic table. The phase of Palladium is solid.
 27,reworded,by_symbol,Pd is written on a label. Which metal is it?,Palladium,E046,lookup,,0,,,
+27,reworded,by_symbol,Pd is written on a label. Which metal is it?,Palladium,E046,fixed,No matching document.,0,,,
 28,reworded,by_symbol,Which element do we abbreviate as V?,Vanadium,E023,closed,phosphorus,0,,,
 28,reworded,by_symbol,Which element do we abbreviate as V?,Vanadium,E023,lower,Vanadium,1,E023,1,Vanadium has atomic number 23. The chemical symbol for Vanadium is V. Vanadium is in period 4 of the periodic table. The phase of Vanadium is solid.
 28,reworded,by_symbol,Which element do we abbreviate as V?,Vanadium,E023,case,Vanadium,1,E023,1,Vanadium has atomic number 23. The chemical symbol for Vanadium is V. Vanadium is in period 4 of the periodic table. The phase of Vanadium is solid.
 28,reworded,by_symbol,Which element do we abbreviate as V?,Vanadium,E023,lookup,Vanadium,1,E023,1,Vanadium has atomic number 23. The chemical symbol for Vanadium is V. Vanadium is in period 4 of the periodic table. The phase of Vanadium is solid.
+28,reworded,by_symbol,Which element do we abbreviate as V?,Vanadium,E023,fixed,Vanadium,1,E023,1,Vanadium has atomic number 23. The chemical symbol for Vanadium is V. Vanadium is in period 4 of the periodic table. The phase of Vanadium is solid.
 29,reworded,by_symbol,"On a periodic table, what does the box marked Ge contain?",Germanium,E032,closed,a syringe,0,,,
 29,reworded,by_symbol,"On a periodic table, what does the box marked Ge contain?",Germanium,E032,lower,atomic number 32,0,E032,1,Germanium has atomic number 32. The chemical symbol for Germanium is Ge. Germanium is in period 4 of the periodic table. The phase of Germanium is solid.
 29,reworded,by_symbol,"On a periodic table, what does the box marked Ge contain?",Germanium,E032,case,atomic number 32,0,E032,1,Germanium has atomic number 32. The chemical symbol for Germanium is Ge. Germanium is in period 4 of the periodic table. The phase of Germanium is solid.
 29,reworded,by_symbol,"On a periodic table, what does the box marked Ge contain?",Germanium,E032,lookup,Germanium,1,E032,1,Germanium has atomic number 32. The chemical symbol for Germanium is Ge. Germanium is in period 4 of the periodic table. The phase of Germanium is solid.
+29,reworded,by_symbol,"On a periodic table, what does the box marked Ge contain?",Germanium,E032,fixed,atomic number 32,0,E032,1,Germanium has atomic number 32. The chemical symbol for Germanium is Ge. Germanium is in period 4 of the periodic table. The phase of Germanium is solid.
 30,reworded,by_symbol,What is the English name for the element written Sc?,Scandium,E021,closed,symbol,0,,,
 30,reworded,by_symbol,What is the English name for the element written Sc?,Scandium,E021,lower,Scandium,1,E021,1,Scandium has atomic number 21. The chemical symbol for Scandium is Sc. Scandium is in period 4 of the periodic table. The phase of Scandium is solid.
 30,reworded,by_symbol,What is the English name for the element written Sc?,Scandium,E021,case,Scandium,1,E021,1,Scandium has atomic number 21. The chemical symbol for Scandium is Sc. Scandium is in period 4 of the periodic table. The phase of Scandium is solid.
 30,reworded,by_symbol,What is the English name for the element written Sc?,Scandium,E021,lookup,Scandium,1,E021,1,Scandium has atomic number 21. The chemical symbol for Scandium is Sc. Scandium is in period 4 of the periodic table. The phase of Scandium is solid.
+30,reworded,by_symbol,What is the English name for the element written Sc?,Scandium,E021,fixed,Scandium,1,E021,1,Scandium has atomic number 21. The chemical symbol for Scandium is Sc. Scandium is in period 4 of the periodic table. The phase of Scandium is solid.
 31,misspelled,number,What is the atomic number of oxgyen?,8,E008,closed,0,0,,,
 31,misspelled,number,What is the atomic number of oxgyen?,8,E008,lower,1,0,E001,8,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 31,misspelled,number,What is the atomic number of oxgyen?,8,E008,case,1,0,E001,8,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 31,misspelled,number,What is the atomic number of oxgyen?,8,E008,lookup,,0,,,
+31,misspelled,number,What is the atomic number of oxgyen?,8,E008,fixed,8,1,E008,1,Oxygen has atomic number 8. The chemical symbol for Oxygen is O. Oxygen is in period 2 of the periodic table. The phase of Oxygen is gas.
 32,misspelled,number,How many protons does a copepr atom have?,29,E029,closed,96,0,,,
 32,misspelled,number,How many protons does a copepr atom have?,29,E029,lower,No matching document.,0,,,
 32,misspelled,number,How many protons does a copepr atom have?,29,E029,case,No matching document.,0,,,
 32,misspelled,number,How many protons does a copepr atom have?,29,E029,lookup,,0,,,
+32,misspelled,number,How many protons does a copepr atom have?,29,E029,fixed,29,1,E029,1,Copper has atomic number 29. The chemical symbol for Copper is Cu. Copper is in period 4 of the periodic table. The phase of Copper is solid.
 33,misspelled,number,What atomic number does zicronium have?,40,E040,closed,atomic number,0,,,
 33,misspelled,number,What atomic number does zicronium have?,40,E040,lower,1,0,E001,40,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 33,misspelled,number,What atomic number does zicronium have?,40,E040,case,1,0,E001,40,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 33,misspelled,number,What atomic number does zicronium have?,40,E040,lookup,,0,,,
+33,misspelled,number,What atomic number does zicronium have?,40,E040,fixed,40,1,E040,1,Zirconium has atomic number 40. The chemical symbol for Zirconium is Zr. Zirconium is in period 5 of the periodic table. The phase of Zirconium is solid.
 34,misspelled,number,What is the atomic number of tugnsten?,74,E074,closed,0,0,,,
 34,misspelled,number,What is the atomic number of tugnsten?,74,E074,lower,1,0,E001,74,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 34,misspelled,number,What is the atomic number of tugnsten?,74,E074,case,1,0,E001,74,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 34,misspelled,number,What is the atomic number of tugnsten?,74,E074,lookup,,0,,,
+34,misspelled,number,What is the atomic number of tugnsten?,74,E074,fixed,74,1,E074,1,Tungsten has atomic number 74. The chemical symbol for Tungsten is W. Tungsten is in period 6 of the periodic table. The phase of Tungsten is solid.
 35,misspelled,number,How many protons are in a xeonn nucleus?,54,E054,closed,96,0,,,
 35,misspelled,number,How many protons are in a xeonn nucleus?,54,E054,lower,4,0,E049,54,Indium has atomic number 49. The chemical symbol for Indium is In. Indium is in period 5 of the periodic table. The phase of Indium is solid.
 35,misspelled,number,How many protons are in a xeonn nucleus?,54,E054,case,0,0,E001,54,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 35,misspelled,number,How many protons are in a xeonn nucleus?,54,E054,lookup,,0,,,
+35,misspelled,number,How many protons are in a xeonn nucleus?,54,E054,fixed,54,1,E054,1,Xenon has atomic number 54. The chemical symbol for Xenon is Xe. Xenon is in period 5 of the periodic table. The phase of Xenon is gas.
 36,misspelled,symbol,What is the chemical symbol for soidum?,Na,E011,closed,symtophor,0,,,
 36,misspelled,symbol,What is the chemical symbol for soidum?,Na,E011,lower,H,0,E001,11,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 36,misspelled,symbol,What is the chemical symbol for soidum?,Na,E011,case,H,0,E001,11,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 36,misspelled,symbol,What is the chemical symbol for soidum?,Na,E011,lookup,,0,,,
+36,misspelled,symbol,What is the chemical symbol for soidum?,Na,E011,fixed,Na,1,E011,1,Sodium has atomic number 11. The chemical symbol for Sodium is Na. Sodium is in period 3 of the periodic table. The phase of Sodium is solid.
 37,misspelled,symbol,Which symbol represents godl?,Au,E079,closed,symphony,0,,,
 37,misspelled,symbol,Which symbol represents godl?,Au,E079,lower,H,0,E001,79,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 37,misspelled,symbol,Which symbol represents godl?,Au,E079,case,H,0,E001,79,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 37,misspelled,symbol,Which symbol represents godl?,Au,E079,lookup,,0,,,
+37,misspelled,symbol,Which symbol represents godl?,Au,E079,fixed,Au,1,E079,1,Gold has atomic number 79. The chemical symbol for Gold is Au. Gold is in period 6 of the periodic table. The phase of Gold is solid.
 38,misspelled,symbol,What is the symbol for poatssium?,K,E019,closed,symphony,0,,,
 38,misspelled,symbol,What is the symbol for poatssium?,K,E019,lower,H,0,E001,19,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 38,misspelled,symbol,What is the symbol for poatssium?,K,E019,case,H,0,E001,19,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 38,misspelled,symbol,What is the symbol for poatssium?,K,E019,lookup,,0,,,
+38,misspelled,symbol,What is the symbol for poatssium?,K,E019,fixed,K,1,E019,1,Potassium has atomic number 19. The chemical symbol for Potassium is K. Potassium is in period 4 of the periodic table. The phase of Potassium is solid.
 39,misspelled,symbol,How is anitmony abbreviated on the periodic table?,Sb,E051,closed,adios,0,,,
 39,misspelled,symbol,How is anitmony abbreviated on the periodic table?,Sb,E051,lower,H,0,E001,51,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 39,misspelled,symbol,How is anitmony abbreviated on the periodic table?,Sb,E051,case,H,0,E001,51,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 39,misspelled,symbol,How is anitmony abbreviated on the periodic table?,Sb,E051,lookup,,0,,,
+39,misspelled,symbol,How is anitmony abbreviated on the periodic table?,Sb,E051,fixed,5,0,E051,1,Antimony has atomic number 51. The chemical symbol for Antimony is Sb. Antimony is in period 5 of the periodic table. The phase of Antimony is solid.
 40,misspelled,symbol,What chemical symbol stands for leda?,Pb,E082,closed,symtosphere,0,,,
 40,misspelled,symbol,What chemical symbol stands for leda?,Pb,E082,lower,H,0,E001,82,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 40,misspelled,symbol,What chemical symbol stands for leda?,Pb,E082,case,H,0,E001,82,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 40,misspelled,symbol,What chemical symbol stands for leda?,Pb,E082,lookup,,0,,,
+40,misspelled,symbol,What chemical symbol stands for leda?,Pb,E082,fixed,Pb,1,E082,1,Lead has atomic number 82. The chemical symbol for Lead is Pb. Lead is in period 6 of the periodic table. The phase of Lead is solid.
 41,misspelled,period,Which period is mangesium in?,3,E012,closed,asexual reproduction,0,,,
 41,misspelled,period,Which period is mangesium in?,3,E012,lower,Period 5,0,E049,13,Indium has atomic number 49. The chemical symbol for Indium is In. Indium is in period 5 of the periodic table. The phase of Indium is solid.
 41,misspelled,period,Which period is mangesium in?,3,E012,case,Period 1,0,E001,12,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 41,misspelled,period,Which period is mangesium in?,3,E012,lookup,,0,,,
+41,misspelled,period,Which period is mangesium in?,3,E012,fixed,3,1,E012,1,Magnesium has atomic number 12. The chemical symbol for Magnesium is Mg. Magnesium is in period 3 of the periodic table. The phase of Magnesium is solid.
 42,misspelled,period,What is the period of ioidne?,5,E053,closed,a period of a period of a period of a period of,0,,,
 42,misspelled,period,What is the period of ioidne?,5,E053,lower,1,0,E001,53,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 42,misspelled,period,What is the period of ioidne?,5,E053,case,1,0,E001,53,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 42,misspelled,period,What is the period of ioidne?,5,E053,lookup,,0,,,
+42,misspelled,period,What is the period of ioidne?,5,E053,fixed,5,1,E053,1,Iodine has atomic number 53. The chemical symbol for Iodine is I. Iodine is in period 5 of the periodic table. The phase of Iodine is solid.
 43,misspelled,period,Which row of the periodic table contains neno?,2,E010,closed,synapse,0,,,
 43,misspelled,period,Which row of the periodic table contains neno?,2,E010,lower,Period 1,0,E001,10,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 43,misspelled,period,Which row of the periodic table contains neno?,2,E010,case,Period 1,0,E001,10,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 43,misspelled,period,Which row of the periodic table contains neno?,2,E010,lookup,,0,,,
+43,misspelled,period,Which row of the periodic table contains neno?,2,E010,fixed,period 2,0,E010,1,Neon has atomic number 10. The chemical symbol for Neon is Ne. Neon is in period 2 of the periodic table. The phase of Neon is gas.
 44,misspelled,period,What period does pltainum belong to?,6,E078,closed,asexual,0,,,
 44,misspelled,period,What period does pltainum belong to?,6,E078,lower,Period 1,0,E001,78,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 44,misspelled,period,What period does pltainum belong to?,6,E078,case,Period 1,0,E001,78,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 44,misspelled,period,What period does pltainum belong to?,6,E078,lookup,,0,,,
+44,misspelled,period,What period does pltainum belong to?,6,E078,fixed,6,1,E078,1,Platinum has atomic number 78. The chemical symbol for Platinum is Pt. Platinum is in period 6 of the periodic table. The phase of Platinum is solid.
 45,misspelled,period,In which period is tiatnium found?,4,E022,closed,epoch,0,,,
 45,misspelled,period,In which period is tiatnium found?,4,E022,lower,5,0,E049,23,Indium has atomic number 49. The chemical symbol for Indium is In. Indium is in period 5 of the periodic table. The phase of Indium is solid.
 45,misspelled,period,In which period is tiatnium found?,4,E022,case,5,0,E049,23,Indium has atomic number 49. The chemical symbol for Indium is In. Indium is in period 5 of the periodic table. The phase of Indium is solid.
 45,misspelled,period,In which period is tiatnium found?,4,E022,lookup,,0,,,
+45,misspelled,period,In which period is tiatnium found?,4,E022,fixed,4,1,E022,1,Titanium has atomic number 22. The chemical symbol for Titanium is Ti. Titanium is in period 4 of the periodic table. The phase of Titanium is solid.
 46,misspelled,phase,What is the phase of mecrury?,liquid,E080,closed,a symphony,0,,,
 46,misspelled,phase,What is the phase of mecrury?,liquid,E080,lower,gas,0,E001,80,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 46,misspelled,phase,What is the phase of mecrury?,liquid,E080,case,gas,0,E001,80,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 46,misspelled,phase,What is the phase of mecrury?,liquid,E080,lookup,,0,,,
+46,misspelled,phase,What is the phase of mecrury?,liquid,E080,fixed,liquid,1,E080,1,Mercury has atomic number 80. The chemical symbol for Mercury is Hg. Mercury is in period 6 of the periodic table. The phase of Mercury is liquid.
 47,misspelled,phase,What state of matter is arogn at room temperature?,gas,E018,closed,a molecule,0,,,
 47,misspelled,phase,What state of matter is arogn at room temperature?,gas,E018,lower,solid,0,E085,19,Astatine has atomic number 85. The chemical symbol for Astatine is At. Astatine is in period 6 of the periodic table. The phase of Astatine is solid.
 47,misspelled,phase,What state of matter is arogn at room temperature?,gas,E018,case,gas,1,E001,18,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 47,misspelled,phase,What state of matter is arogn at room temperature?,gas,E018,lookup,,0,,,
+47,misspelled,phase,What state of matter is arogn at room temperature?,gas,E018,fixed,phase,0,E018,1,Argon has atomic number 18. The chemical symbol for Argon is Ar. Argon is in period 3 of the periodic table. The phase of Argon is gas.
 48,misspelled,phase,Is brmoine a solid liquid or gas at room temperature?,liquid,E035,closed,gas,0,,,
 48,misspelled,phase,Is brmoine a solid liquid or gas at room temperature?,liquid,E035,lower,solid,0,E085,2,Astatine has atomic number 85. The chemical symbol for Astatine is At. Astatine is in period 6 of the periodic table. The phase of Astatine is solid.
 48,misspelled,phase,Is brmoine a solid liquid or gas at room temperature?,liquid,E035,case,gas,0,E035,1,Bromine has atomic number 35. The chemical symbol for Bromine is Br. Bromine is in period 4 of the periodic table. The phase of Bromine is liquid.
 48,misspelled,phase,Is brmoine a solid liquid or gas at room temperature?,liquid,E035,lookup,,0,,,
+48,misspelled,phase,Is brmoine a solid liquid or gas at room temperature?,liquid,E035,fixed,gas,0,E035,1,Bromine has atomic number 35. The chemical symbol for Bromine is Br. Bromine is in period 4 of the periodic table. The phase of Bromine is liquid.
 49,misspelled,phase,What is the physical state of zicn?,solid,E030,closed,a saline,0,,,
 49,misspelled,phase,What is the physical state of zicn?,solid,E030,lower,H,0,E001,30,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 49,misspelled,phase,What is the physical state of zicn?,solid,E030,case,H,0,E001,30,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 49,misspelled,phase,What is the physical state of zicn?,solid,E030,lookup,,0,,,
+49,misspelled,phase,What is the physical state of zicn?,solid,E030,fixed,solid,1,E030,1,Zinc has atomic number 30. The chemical symbol for Zinc is Zn. Zinc is in period 4 of the periodic table. The phase of Zinc is solid.
 50,misspelled,phase,Which phase is listed for heilum?,gas,E002,closed,helium,0,,,
 50,misspelled,phase,Which phase is listed for heilum?,gas,E002,lower,gas,1,E001,2,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 50,misspelled,phase,Which phase is listed for heilum?,gas,E002,case,gas,1,E001,2,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 50,misspelled,phase,Which phase is listed for heilum?,gas,E002,lookup,,0,,,
+50,misspelled,phase,Which phase is listed for heilum?,gas,E002,fixed,gas,1,E002,1,Helium has atomic number 2. The chemical symbol for Helium is He. Helium is in period 1 of the periodic table. The phase of Helium is gas.
 51,unanswerable,none,What is the melting point of iron?,,,closed,a molten metal,0,,,
 51,unanswerable,none,What is the melting point of iron?,,,lower,4,0,E026,,Iron has atomic number 26. The chemical symbol for Iron is Fe. Iron is in period 4 of the periodic table. The phase of Iron is solid.
 51,unanswerable,none,What is the melting point of iron?,,,case,4,0,E026,,Iron has atomic number 26. The chemical symbol for Iron is Fe. Iron is in period 4 of the periodic table. The phase of Iron is solid.
 51,unanswerable,none,What is the melting point of iron?,,,lookup,,1,,,
+51,unanswerable,none,What is the melting point of iron?,,,fixed,No matching document.,1,,,
 52,unanswerable,none,What is the boiling point of mercury?,,,closed,a vapor,0,,,
 52,unanswerable,none,What is the boiling point of mercury?,,,lower,a).,0,E080,,Mercury has atomic number 80. The chemical symbol for Mercury is Hg. Mercury is in period 6 of the periodic table. The phase of Mercury is liquid.
 52,unanswerable,none,What is the boiling point of mercury?,,,case,a).,0,E080,,Mercury has atomic number 80. The chemical symbol for Mercury is Hg. Mercury is in period 6 of the periodic table. The phase of Mercury is liquid.
 52,unanswerable,none,What is the boiling point of mercury?,,,lookup,,1,,,
+52,unanswerable,none,What is the boiling point of mercury?,,,fixed,No matching document.,1,,,
 53,unanswerable,none,How dense is gold?,,,closed,a pound,0,,,
 53,unanswerable,none,How dense is gold?,,,lower,a).,0,E079,,Gold has atomic number 79. The chemical symbol for Gold is Au. Gold is in period 6 of the periodic table. The phase of Gold is solid.
 53,unanswerable,none,How dense is gold?,,,case,a).,0,E079,,Gold has atomic number 79. The chemical symbol for Gold is Au. Gold is in period 6 of the periodic table. The phase of Gold is solid.
 53,unanswerable,none,How dense is gold?,,,lookup,,1,,,
+53,unanswerable,none,How dense is gold?,,,fixed,No matching document.,1,,,
 54,unanswerable,none,Who discovered radium?,,,closed,john s. w. s. w. s,0,,,
 54,unanswerable,none,Who discovered radium?,,,lower,astrologer,0,E088,,Radium has atomic number 88. The chemical symbol for Radium is Ra. Radium is in period 7 of the periodic table. The phase of Radium is solid.
 54,unanswerable,none,Who discovered radium?,,,case,astrologer,0,E088,,Radium has atomic number 88. The chemical symbol for Radium is Ra. Radium is in period 7 of the periodic table. The phase of Radium is solid.
 54,unanswerable,none,Who discovered radium?,,,lookup,,1,,,
+54,unanswerable,none,Who discovered radium?,,,fixed,No matching document.,1,,,
 55,unanswerable,none,When was oxygen discovered?,,,closed,1893,0,,,
 55,unanswerable,none,When was oxygen discovered?,,,lower,Period 2,0,E008,,Oxygen has atomic number 8. The chemical symbol for Oxygen is O. Oxygen is in period 2 of the periodic table. The phase of Oxygen is gas.
 55,unanswerable,none,When was oxygen discovered?,,,case,Period 2,0,E008,,Oxygen has atomic number 8. The chemical symbol for Oxygen is O. Oxygen is in period 2 of the periodic table. The phase of Oxygen is gas.
 55,unanswerable,none,When was oxygen discovered?,,,lookup,,1,,,
+55,unanswerable,none,When was oxygen discovered?,,,fixed,No matching document.,1,,,
 56,unanswerable,none,What color is copper?,,,closed,copper,0,,,
 56,unanswerable,none,What color is copper?,,,lower,solid,0,E029,,Copper has atomic number 29. The chemical symbol for Copper is Cu. Copper is in period 4 of the periodic table. The phase of Copper is solid.
 56,unanswerable,none,What color is copper?,,,case,solid,0,E029,,Copper has atomic number 29. The chemical symbol for Copper is Cu. Copper is in period 4 of the periodic table. The phase of Copper is solid.
 56,unanswerable,none,What color is copper?,,,lookup,,1,,,
+56,unanswerable,none,What color is copper?,,,fixed,No matching document.,1,,,
 57,unanswerable,none,How many neutrons are in the most common form of helium?,,,closed,ten,0,,,
 57,unanswerable,none,How many neutrons are in the most common form of helium?,,,lower,2,0,E002,,Helium has atomic number 2. The chemical symbol for Helium is He. Helium is in period 1 of the periodic table. The phase of Helium is gas.
 57,unanswerable,none,How many neutrons are in the most common form of helium?,,,case,2,0,E002,,Helium has atomic number 2. The chemical symbol for Helium is He. Helium is in period 1 of the periodic table. The phase of Helium is gas.
 57,unanswerable,none,How many neutrons are in the most common form of helium?,,,lookup,,1,,,
+57,unanswerable,none,How many neutrons are in the most common form of helium?,,,fixed,2,0,E002,,Helium has atomic number 2. The chemical symbol for Helium is He. Helium is in period 1 of the periodic table. The phase of Helium is gas.
 58,unanswerable,none,What is the atomic mass of sodium?,,,closed,atomic mass,0,,,
 58,unanswerable,none,What is the atomic mass of sodium?,,,lower,11,0,E011,,Sodium has atomic number 11. The chemical symbol for Sodium is Na. Sodium is in period 3 of the periodic table. The phase of Sodium is solid.
 58,unanswerable,none,What is the atomic mass of sodium?,,,case,11,0,E011,,Sodium has atomic number 11. The chemical symbol for Sodium is Na. Sodium is in period 3 of the periodic table. The phase of Sodium is solid.
 58,unanswerable,none,What is the atomic mass of sodium?,,,lookup,,1,,,
+58,unanswerable,none,What is the atomic mass of sodium?,,,fixed,No matching document.,1,,,
 59,unanswerable,none,What is the electronegativity of fluorine?,,,closed,a refraction of a refraction of a re,0,,,
 59,unanswerable,none,What is the electronegativity of fluorine?,,,lower,atomic number 9,0,E009,,Fluorine has atomic number 9. The chemical symbol for Fluorine is F. Fluorine is in period 2 of the periodic table. The phase of Fluorine is gas.
 59,unanswerable,none,What is the electronegativity of fluorine?,,,case,atomic number 9,0,E009,,Fluorine has atomic number 9. The chemical symbol for Fluorine is F. Fluorine is in period 2 of the periodic table. The phase of Fluorine is gas.
 59,unanswerable,none,What is the electronegativity of fluorine?,,,lookup,,1,,,
+59,unanswerable,none,What is the electronegativity of fluorine?,,,fixed,No matching document.,1,,,
 60,unanswerable,none,Which group is chlorine in?,,,closed,sulphuric acid,0,,,
 60,unanswerable,none,Which group is chlorine in?,,,lower,Period 3,0,E017,,Chlorine has atomic number 17. The chemical symbol for Chlorine is Cl. Chlorine is in period 3 of the periodic table. The phase of Chlorine is gas.
 60,unanswerable,none,Which group is chlorine in?,,,case,Period 3,0,E017,,Chlorine has atomic number 17. The chemical symbol for Chlorine is Cl. Chlorine is in period 3 of the periodic table. The phase of Chlorine is gas.
 60,unanswerable,none,Which group is chlorine in?,,,lookup,,1,,,
+60,unanswerable,none,Which group is chlorine in?,,,fixed,No matching document.,1,,,
 61,unanswerable,none,How many valence electrons does magnesium have?,,,closed,66,0,,,
 61,unanswerable,none,How many valence electrons does magnesium have?,,,lower,ii.,0,E012,,Magnesium has atomic number 12. The chemical symbol for Magnesium is Mg. Magnesium is in period 3 of the periodic table. The phase of Magnesium is solid.
 61,unanswerable,none,How many valence electrons does magnesium have?,,,case,ii.,0,E012,,Magnesium has atomic number 12. The chemical symbol for Magnesium is Mg. Magnesium is in period 3 of the periodic table. The phase of Magnesium is solid.
 61,unanswerable,none,How many valence electrons does magnesium have?,,,lookup,,1,,,
+61,unanswerable,none,How many valence electrons does magnesium have?,,,fixed,No matching document.,1,,,
 62,unanswerable,none,What is silver used for?,,,closed,a sandstone,0,,,
 62,unanswerable,none,What is silver used for?,,,lower,a chemical symbol,0,E047,,Silver has atomic number 47. The chemical symbol for Silver is Ag. Silver is in period 5 of the periodic table. The phase of Silver is solid.
 62,unanswerable,none,What is silver used for?,,,case,a chemical symbol,0,E047,,Silver has atomic number 47. The chemical symbol for Silver is Ag. Silver is in period 5 of the periodic table. The phase of Silver is solid.
 62,unanswerable,none,What is silver used for?,,,lookup,,1,,,
+62,unanswerable,none,What is silver used for?,,,fixed,No matching document.,1,,,
 63,unanswerable,none,Is lead poisonous?,,,closed,no,0,,,
 63,unanswerable,none,Is lead poisonous?,,,lower,no,0,E082,,Lead has atomic number 82. The chemical symbol for Lead is Pb. Lead is in period 6 of the periodic table. The phase of Lead is solid.
 63,unanswerable,none,Is lead poisonous?,,,case,no,0,E082,,Lead has atomic number 82. The chemical symbol for Lead is Pb. Lead is in period 6 of the periodic table. The phase of Lead is solid.
 63,unanswerable,none,Is lead poisonous?,,,lookup,,1,,,
+63,unanswerable,none,Is lead poisonous?,,,fixed,No matching document.,1,,,
 64,unanswerable,none,Where does the name tungsten come from?,,,closed,tungsten,0,,,
 64,unanswerable,none,Where does the name tungsten come from?,,,lower,74,0,E074,,Tungsten has atomic number 74. The chemical symbol for Tungsten is W. Tungsten is in period 6 of the periodic table. The phase of Tungsten is solid.
 64,unanswerable,none,Where does the name tungsten come from?,,,case,74,0,E074,,Tungsten has atomic number 74. The chemical symbol for Tungsten is W. Tungsten is in period 6 of the periodic table. The phase of Tungsten is solid.
 64,unanswerable,none,Where does the name tungsten come from?,,,lookup,,1,,,
+64,unanswerable,none,Where does the name tungsten come from?,,,fixed,No matching document.,1,,,
 65,unanswerable,none,How much does platinum cost?,,,closed,$45,0,,,
 65,unanswerable,none,How much does platinum cost?,,,lower,78,0,E078,,Platinum has atomic number 78. The chemical symbol for Platinum is Pt. Platinum is in period 6 of the periodic table. The phase of Platinum is solid.
 65,unanswerable,none,How much does platinum cost?,,,case,78,0,E078,,Platinum has atomic number 78. The chemical symbol for Platinum is Pt. Platinum is in period 6 of the periodic table. The phase of Platinum is solid.
 65,unanswerable,none,How much does platinum cost?,,,lookup,,1,,,
+65,unanswerable,none,How much does platinum cost?,,,fixed,No matching document.,1,,,
 66,unanswerable,none,What is the half-life of uranium?,,,closed,a half-life,0,,,
 66,unanswerable,none,What is the half-life of uranium?,,,lower,7,0,E092,,Uranium has atomic number 92. The chemical symbol for Uranium is U. Uranium is in period 7 of the periodic table. The phase of Uranium is solid.
 66,unanswerable,none,What is the half-life of uranium?,,,case,7,0,E092,,Uranium has atomic number 92. The chemical symbol for Uranium is U. Uranium is in period 7 of the periodic table. The phase of Uranium is solid.
 66,unanswerable,none,What is the half-life of uranium?,,,lookup,,1,,,
+66,unanswerable,none,What is the half-life of uranium?,,,fixed,No matching document.,1,,,
 67,unanswerable,none,Is neon a noble gas?,,,closed,no,0,,,
 67,unanswerable,none,Is neon a noble gas?,,,lower,No,0,E010,,Neon has atomic number 10. The chemical symbol for Neon is Ne. Neon is in period 2 of the periodic table. The phase of Neon is gas.
 67,unanswerable,none,Is neon a noble gas?,,,case,No,0,E010,,Neon has atomic number 10. The chemical symbol for Neon is Ne. Neon is in period 2 of the periodic table. The phase of Neon is gas.
 67,unanswerable,none,Is neon a noble gas?,,,lookup,Gas,0,E010,,Neon has atomic number 10. The chemical symbol for Neon is Ne. Neon is in period 2 of the periodic table. The phase of Neon is gas.
+67,unanswerable,none,Is neon a noble gas?,,,fixed,No,0,E010,,Neon has atomic number 10. The chemical symbol for Neon is Ne. Neon is in period 2 of the periodic table. The phase of Neon is gas.
 68,unanswerable,none,What is the crystal structure of titanium?,,,closed,a crystalline structure,0,,,
 68,unanswerable,none,What is the crystal structure of titanium?,,,lower,titanium is in period 4 of the periodic table,0,E022,,Titanium has atomic number 22. The chemical symbol for Titanium is Ti. Titanium is in period 4 of the periodic table. The phase of Titanium is solid.
 68,unanswerable,none,What is the crystal structure of titanium?,,,case,titanium is in period 4 of the periodic table,0,E022,,Titanium has atomic number 22. The chemical symbol for Titanium is Ti. Titanium is in period 4 of the periodic table. The phase of Titanium is solid.
 68,unanswerable,none,What is the crystal structure of titanium?,,,lookup,,1,,,
+68,unanswerable,none,What is the crystal structure of titanium?,,,fixed,No matching document.,1,,,
 69,unanswerable,none,Which element is the most abundant in the Earth's crust?,,,closed,helium,0,,,
 69,unanswerable,none,Which element is the most abundant in the Earth's crust?,,,lower,Sulfur,0,E016,,Sulfur has atomic number 16. The chemical symbol for Sulfur is S. Sulfur is in period 3 of the periodic table. The phase of Sulfur is solid.
 69,unanswerable,none,Which element is the most abundant in the Earth's crust?,,,case,hydrogen,0,E001,,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 69,unanswerable,none,Which element is the most abundant in the Earth's crust?,,,lookup,,1,,,
+69,unanswerable,none,Which element is the most abundant in the Earth's crust?,,,fixed,No matching document.,1,,,
 70,unanswerable,none,Which acid contains sulfur and is used in car batteries?,,,closed,sulphuric acid,0,,,
 70,unanswerable,none,Which acid contains sulfur and is used in car batteries?,,,lower,Sulfur,0,E016,,Sulfur has atomic number 16. The chemical symbol for Sulfur is S. Sulfur is in period 3 of the periodic table. The phase of Sulfur is solid.
 70,unanswerable,none,Which acid contains sulfur and is used in car batteries?,,,case,Sulfur,0,E016,,Sulfur has atomic number 16. The chemical symbol for Sulfur is S. Sulfur is in period 3 of the periodic table. The phase of Sulfur is solid.
 70,unanswerable,none,Which acid contains sulfur and is used in car batteries?,,,lookup,,1,,,
+70,unanswerable,none,Which acid contains sulfur and is used in car batteries?,,,fixed,No matching document.,1,,,
 71,unanswerable,none,Which element has atomic number 150?,,,closed,helium,0,,,
 71,unanswerable,none,Which element has atomic number 150?,,,lower,Hydrogen,0,E001,,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 71,unanswerable,none,Which element has atomic number 150?,,,case,Hydrogen,0,E001,,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 71,unanswerable,none,Which element has atomic number 150?,,,lookup,,1,,,
+71,unanswerable,none,Which element has atomic number 150?,,,fixed,No matching document.,1,,,
 72,unanswerable,none,What is the symbol for vibranium?,,,closed,symphony,0,,,
 72,unanswerable,none,What is the symbol for vibranium?,,,lower,H,0,E001,,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 72,unanswerable,none,What is the symbol for vibranium?,,,case,H,0,E001,,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 72,unanswerable,none,What is the symbol for vibranium?,,,lookup,,1,,,
+72,unanswerable,none,What is the symbol for vibranium?,,,fixed,No matching document.,1,,,
 73,unanswerable,none,Which element has the symbol Xx?,,,closed,helium,0,,,
 73,unanswerable,none,Which element has the symbol Xx?,,,lower,H,0,E001,,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 73,unanswerable,none,Which element has the symbol Xx?,,,case,H,0,E001,,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 73,unanswerable,none,Which element has the symbol Xx?,,,lookup,,1,,,
+73,unanswerable,none,Which element has the symbol Xx?,,,fixed,No matching document.,1,,,
 74,unanswerable,none,What period is bronze in?,,,closed,1860s,0,,,
 74,unanswerable,none,What period is bronze in?,,,lower,5,0,E049,,Indium has atomic number 49. The chemical symbol for Indium is In. Indium is in period 5 of the periodic table. The phase of Indium is solid.
 74,unanswerable,none,What period is bronze in?,,,case,1,0,E001,,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 74,unanswerable,none,What period is bronze in?,,,lookup,,1,,,
+74,unanswerable,none,What period is bronze in?,,,fixed,No matching document.,1,,,
 75,unanswerable,none,What is the atomic number of water?,,,closed,0,0,,,
 75,unanswerable,none,What is the atomic number of water?,,,lower,1,0,E001,,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 75,unanswerable,none,What is the atomic number of water?,,,case,1,0,E001,,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 75,unanswerable,none,What is the atomic number of water?,,,lookup,,1,,,
+75,unanswerable,none,What is the atomic number of water?,,,fixed,No matching document.,1,,,
 76,unanswerable,none,Who wrote Romeo and Juliet?,,,closed,john scott,0,,,
 76,unanswerable,none,Who wrote Romeo and Juliet?,,,lower,No matching document.,1,,,
 76,unanswerable,none,Who wrote Romeo and Juliet?,,,case,No matching document.,1,,,
 76,unanswerable,none,Who wrote Romeo and Juliet?,,,lookup,,1,,,
+76,unanswerable,none,Who wrote Romeo and Juliet?,,,fixed,No matching document.,1,,,
 77,unanswerable,none,What is the capital of France?,,,closed,london,0,,,
 77,unanswerable,none,What is the capital of France?,,,lower,l'Organisation de l'Organisation de l,0,E001,,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 77,unanswerable,none,What is the capital of France?,,,case,l'Organisation de l'Organisation de l,0,E001,,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 77,unanswerable,none,What is the capital of France?,,,lookup,,1,,,
+77,unanswerable,none,What is the capital of France?,,,fixed,No matching document.,1,,,
 78,unanswerable,none,How many days are in a leap year?,,,closed,0,0,,,
 78,unanswerable,none,How many days are in a leap year?,,,lower,4,0,E049,,Indium has atomic number 49. The chemical symbol for Indium is In. Indium is in period 5 of the periodic table. The phase of Indium is solid.
 78,unanswerable,none,How many days are in a leap year?,,,case,0,0,E001,,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 78,unanswerable,none,How many days are in a leap year?,,,lookup,,1,,,
+78,unanswerable,none,How many days are in a leap year?,,,fixed,No matching document.,1,,,
 79,unanswerable,none,What is the phase of the moon tonight?,,,closed,,1,,,
 79,unanswerable,none,What is the phase of the moon tonight?,,,lower,gas,0,E001,,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 79,unanswerable,none,What is the phase of the moon tonight?,,,case,gas,0,E001,,Hydrogen has atomic number 1. The chemical symbol for Hydrogen is H. Hydrogen is in period 1 of the periodic table. The phase of Hydrogen is gas.
 79,unanswerable,none,What is the phase of the moon tonight?,,,lookup,,1,,,
+79,unanswerable,none,What is the phase of the moon tonight?,,,fixed,No matching document.,1,,,
 80,unanswerable,none,How do I reset my password?,,,closed,Use a swab of the password.,0,,,
 80,unanswerable,none,How do I reset my password?,,,lower,Iodine is in period 5 of the periodic table. The phase of,0,E053,,Iodine has atomic number 53. The chemical symbol for Iodine is I. Iodine is in period 5 of the periodic table. The phase of Iodine is solid.
 80,unanswerable,none,How do I reset my password?,,,case,Iodine is in period 5 of the periodic table. The phase of,0,E053,,Iodine has atomic number 53. The chemical symbol for Iodine is I. Iodine is in period 5 of the periodic table. The phase of Iodine is solid.
 80,unanswerable,none,How do I reset my password?,,,lookup,Iodine,0,E053,,Iodine has atomic number 53. The chemical symbol for Iodine is I. Iodine is in period 5 of the periodic table. The phase of Iodine is solid.
+80,unanswerable,none,How do I reset my password?,,,fixed,No matching document.,1,,,
