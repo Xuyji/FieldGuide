@@ -1,0 +1,35 @@
+# Field Guide
+A small retrieval-augmented question answering system for the periodic table.
+
+## Run the project
+
+Unzip first. Open a terminal in the FieldGuide folder. Python 3.12 on a CPU was used for testing. In Windows PowerShell run
+
+    python audit.py
+    python -m venv .venv
+    .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+    .\.venv\Scripts\python.exe guide.py "Which element has the symbol Sn?"
+    .\.venv\Scripts\python.exe guide.py --evaluate
+
+On macOS or Linux use python3 and .venv/bin/python. The first model run downloads Google's FLAN-T5-small checkpoint from Hugging Face (about 308 MB for weights). No paid key is needed. For a local copy set GUIDE_MODEL to the checkpoint directory, including tokenizer files, before running. Example in PowerShell
+
+    $env:GUIDE_MODEL = "C:\models\flan-t5-small"
+
+The tested environment used Python 3.12.1, PyTorch 2.15.0+cpu, Transformers 4.48.3, Tokenizers 0.21.4, huggingface-hub 0.36.2 and safetensors 0.8.0. The torch range allows other CPU builds. Numerical differences can affect decoding. Model weights SHA-256 was 495fa51e204676f1a857a9fc13c4c89f3f5ba9f480b898cebca02add25e6d749.
+
+## Read the output
+
+The three answers use the same generator. Closed runs without context. Lower uses BM25 after lowercasing. Case keeps short tokens case sensitive. Each retrieval answer shows the local source ID, text and an optional background link. Only the local passage goes into the model. Check the passage before trusting the answer. Limit questions to one element and one of the four properties. An unrelated question can still match common words.
+
+The evaluation command overwrites results.csv. Keep the original ZIP for comparison. Run python audit.py to check saved scores and source texts using only the standard library. An empty gold_rank means no ranked gold passage or no retrieval. questions.csv contains the single relevant document ID and expected answer for each question. The evaluator never sends those labels to the model.
+
+## Collection and provenance
+
+facts.json contains selected factual fields from Bowserinator's Periodic Table JSON, records 1 through 118. The upstream JSON had SHA-256 e34d5ea4c20c3fd5c51cef52360d1527e4fbdcaebc141f3b74f4dabd3d910638. No article summaries or images were used. Source links are inherited from the data. The phase field follows the dataset, including predictions for some heavy elements. It is not a complete scientific reference.
+
+https://github.com/Bowserinator/Periodic-Table-JSON
+https://raw.githubusercontent.com/Bowserinator/Periodic-Table-JSON/master/PeriodicTableJSON.json
+
+Run python build.py to regenerate documents.json from the included snapshot. To extend this experiment, add fresh questions and judgments before running evaluation. Use a separate test set if tuning prompts. See the report for scoring rules, limitations and references. Model card and license (Apache 2.0)
+
+https://huggingface.co/google/flan-t5-small

@@ -1,0 +1,31 @@
+kind,question,answer,gold
+number,What is the atomic number of oxygen?,8,E008
+number,How many protons does a copper atom have?,29,E029
+number,What atomic number does zirconium have?,40,E040
+number,What is the atomic number of tungsten?,74,E074
+number,How many protons are in a xenon nucleus?,54,E054
+symbol,What is the chemical symbol for sodium?,Na,E011
+symbol,Which symbol represents gold?,Au,E079
+symbol,What is the symbol for potassium?,K,E019
+symbol,How is antimony abbreviated on the periodic table?,Sb,E051
+symbol,What chemical symbol stands for lead?,Pb,E082
+period,Which period is magnesium in?,3,E012
+period,What is the period of iodine?,5,E053
+period,Which row of the periodic table contains neon?,2,E010
+period,What period does platinum belong to?,6,E078
+period,In which period is titanium found?,4,E022
+phase,What is the phase of mercury?,liquid,E080
+phase,What state of matter is argon at room temperature?,gas,E018
+phase,Is bromine a solid liquid or gas at room temperature?,liquid,E035
+phase,What is the physical state of zinc?,solid,E030
+phase,Which phase is listed for helium?,gas,E002
+by_number,Which element has atomic number 26?,Iron,E026
+by_number,What element has 47 protons?,Silver,E047
+by_number,Name the element with atomic number 5.,Boron,E005
+by_number,Which element is number 36 on the periodic table?,Krypton,E036
+by_number,Which element has atomic number 83?,Bismuth,E083
+by_symbol,Which element has the symbol Sn?,Tin,E050
+by_symbol,What element does Fe stand for?,Iron,E026
+by_symbol,Which element has the chemical symbol In?,Indium,E049
+by_symbol,What is the full name of the element with symbol W?,Tungsten,E074
+by_symbol,Which element is represented by As?,Arsenic,E033

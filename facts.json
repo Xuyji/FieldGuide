@@ -1,0 +1,946 @@
+[
+  {
+    "name": "Hydrogen",
+    "number": 1,
+    "symbol": "H",
+    "period": 1,
+    "phase": "Gas",
+    "source": "https://en.wikipedia.org/wiki/Hydrogen"
+  },
+  {
+    "name": "Helium",
+    "number": 2,
+    "symbol": "He",
+    "period": 1,
+    "phase": "Gas",
+    "source": "https://en.wikipedia.org/wiki/Helium"
+  },
+  {
+    "name": "Lithium",
+    "number": 3,
+    "symbol": "Li",
+    "period": 2,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Lithium"
+  },
+  {
+    "name": "Beryllium",
+    "number": 4,
+    "symbol": "Be",
+    "period": 2,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Beryllium"
+  },
+  {
+    "name": "Boron",
+    "number": 5,
+    "symbol": "B",
+    "period": 2,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Boron"
+  },
+  {
+    "name": "Carbon",
+    "number": 6,
+    "symbol": "C",
+    "period": 2,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Carbon"
+  },
+  {
+    "name": "Nitrogen",
+    "number": 7,
+    "symbol": "N",
+    "period": 2,
+    "phase": "Gas",
+    "source": "https://en.wikipedia.org/wiki/Nitrogen"
+  },
+  {
+    "name": "Oxygen",
+    "number": 8,
+    "symbol": "O",
+    "period": 2,
+    "phase": "Gas",
+    "source": "https://en.wikipedia.org/wiki/Oxygen"
+  },
+  {
+    "name": "Fluorine",
+    "number": 9,
+    "symbol": "F",
+    "period": 2,
+    "phase": "Gas",
+    "source": "https://en.wikipedia.org/wiki/Fluorine"
+  },
+  {
+    "name": "Neon",
+    "number": 10,
+    "symbol": "Ne",
+    "period": 2,
+    "phase": "Gas",
+    "source": "https://en.wikipedia.org/wiki/Neon"
+  },
+  {
+    "name": "Sodium",
+    "number": 11,
+    "symbol": "Na",
+    "period": 3,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Sodium"
+  },
+  {
+    "name": "Magnesium",
+    "number": 12,
+    "symbol": "Mg",
+    "period": 3,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Magnesium"
+  },
+  {
+    "name": "Aluminium",
+    "number": 13,
+    "symbol": "Al",
+    "period": 3,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Aluminium"
+  },
+  {
+    "name": "Silicon",
+    "number": 14,
+    "symbol": "Si",
+    "period": 3,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Silicon"
+  },
+  {
+    "name": "Phosphorus",
+    "number": 15,
+    "symbol": "P",
+    "period": 3,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Phosphorus"
+  },
+  {
+    "name": "Sulfur",
+    "number": 16,
+    "symbol": "S",
+    "period": 3,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Sulfur"
+  },
+  {
+    "name": "Chlorine",
+    "number": 17,
+    "symbol": "Cl",
+    "period": 3,
+    "phase": "Gas",
+    "source": "https://en.wikipedia.org/wiki/Chlorine"
+  },
+  {
+    "name": "Argon",
+    "number": 18,
+    "symbol": "Ar",
+    "period": 3,
+    "phase": "Gas",
+    "source": "https://en.wikipedia.org/wiki/Argon"
+  },
+  {
+    "name": "Potassium",
+    "number": 19,
+    "symbol": "K",
+    "period": 4,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Potassium"
+  },
+  {
+    "name": "Calcium",
+    "number": 20,
+    "symbol": "Ca",
+    "period": 4,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Calcium"
+  },
+  {
+    "name": "Scandium",
+    "number": 21,
+    "symbol": "Sc",
+    "period": 4,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Scandium"
+  },
+  {
+    "name": "Titanium",
+    "number": 22,
+    "symbol": "Ti",
+    "period": 4,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Titanium"
+  },
+  {
+    "name": "Vanadium",
+    "number": 23,
+    "symbol": "V",
+    "period": 4,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Vanadium"
+  },
+  {
+    "name": "Chromium",
+    "number": 24,
+    "symbol": "Cr",
+    "period": 4,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Chromium"
+  },
+  {
+    "name": "Manganese",
+    "number": 25,
+    "symbol": "Mn",
+    "period": 4,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Manganese"
+  },
+  {
+    "name": "Iron",
+    "number": 26,
+    "symbol": "Fe",
+    "period": 4,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Iron"
+  },
+  {
+    "name": "Cobalt",
+    "number": 27,
+    "symbol": "Co",
+    "period": 4,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Cobalt"
+  },
+  {
+    "name": "Nickel",
+    "number": 28,
+    "symbol": "Ni",
+    "period": 4,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Nickel"
+  },
+  {
+    "name": "Copper",
+    "number": 29,
+    "symbol": "Cu",
+    "period": 4,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Copper"
+  },
+  {
+    "name": "Zinc",
+    "number": 30,
+    "symbol": "Zn",
+    "period": 4,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Zinc"
+  },
+  {
+    "name": "Gallium",
+    "number": 31,
+    "symbol": "Ga",
+    "period": 4,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Gallium"
+  },
+  {
+    "name": "Germanium",
+    "number": 32,
+    "symbol": "Ge",
+    "period": 4,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Germanium"
+  },
+  {
+    "name": "Arsenic",
+    "number": 33,
+    "symbol": "As",
+    "period": 4,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Arsenic"
+  },
+  {
+    "name": "Selenium",
+    "number": 34,
+    "symbol": "Se",
+    "period": 4,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Selenium"
+  },
+  {
+    "name": "Bromine",
+    "number": 35,
+    "symbol": "Br",
+    "period": 4,
+    "phase": "Liquid",
+    "source": "https://en.wikipedia.org/wiki/Bromine"
+  },
+  {
+    "name": "Krypton",
+    "number": 36,
+    "symbol": "Kr",
+    "period": 4,
+    "phase": "Gas",
+    "source": "https://en.wikipedia.org/wiki/Krypton"
+  },
+  {
+    "name": "Rubidium",
+    "number": 37,
+    "symbol": "Rb",
+    "period": 5,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Rubidium"
+  },
+  {
+    "name": "Strontium",
+    "number": 38,
+    "symbol": "Sr",
+    "period": 5,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Strontium"
+  },
+  {
+    "name": "Yttrium",
+    "number": 39,
+    "symbol": "Y",
+    "period": 5,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Yttrium"
+  },
+  {
+    "name": "Zirconium",
+    "number": 40,
+    "symbol": "Zr",
+    "period": 5,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Zirconium"
+  },
+  {
+    "name": "Niobium",
+    "number": 41,
+    "symbol": "Nb",
+    "period": 5,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Niobium"
+  },
+  {
+    "name": "Molybdenum",
+    "number": 42,
+    "symbol": "Mo",
+    "period": 5,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Molybdenum"
+  },
+  {
+    "name": "Technetium",
+    "number": 43,
+    "symbol": "Tc",
+    "period": 5,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Technetium"
+  },
+  {
+    "name": "Ruthenium",
+    "number": 44,
+    "symbol": "Ru",
+    "period": 5,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Ruthenium"
+  },
+  {
+    "name": "Rhodium",
+    "number": 45,
+    "symbol": "Rh",
+    "period": 5,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Rhodium"
+  },
+  {
+    "name": "Palladium",
+    "number": 46,
+    "symbol": "Pd",
+    "period": 5,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Palladium"
+  },
+  {
+    "name": "Silver",
+    "number": 47,
+    "symbol": "Ag",
+    "period": 5,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Silver"
+  },
+  {
+    "name": "Cadmium",
+    "number": 48,
+    "symbol": "Cd",
+    "period": 5,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Cadmium"
+  },
+  {
+    "name": "Indium",
+    "number": 49,
+    "symbol": "In",
+    "period": 5,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Indium"
+  },
+  {
+    "name": "Tin",
+    "number": 50,
+    "symbol": "Sn",
+    "period": 5,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Tin"
+  },
+  {
+    "name": "Antimony",
+    "number": 51,
+    "symbol": "Sb",
+    "period": 5,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Antimony"
+  },
+  {
+    "name": "Tellurium",
+    "number": 52,
+    "symbol": "Te",
+    "period": 5,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Tellurium"
+  },
+  {
+    "name": "Iodine",
+    "number": 53,
+    "symbol": "I",
+    "period": 5,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Iodine"
+  },
+  {
+    "name": "Xenon",
+    "number": 54,
+    "symbol": "Xe",
+    "period": 5,
+    "phase": "Gas",
+    "source": "https://en.wikipedia.org/wiki/Xenon"
+  },
+  {
+    "name": "Cesium",
+    "number": 55,
+    "symbol": "Cs",
+    "period": 6,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Cesium"
+  },
+  {
+    "name": "Barium",
+    "number": 56,
+    "symbol": "Ba",
+    "period": 6,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Barium"
+  },
+  {
+    "name": "Lanthanum",
+    "number": 57,
+    "symbol": "La",
+    "period": 6,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Lanthanum"
+  },
+  {
+    "name": "Cerium",
+    "number": 58,
+    "symbol": "Ce",
+    "period": 6,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Cerium"
+  },
+  {
+    "name": "Praseodymium",
+    "number": 59,
+    "symbol": "Pr",
+    "period": 6,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Praseodymium"
+  },
+  {
+    "name": "Neodymium",
+    "number": 60,
+    "symbol": "Nd",
+    "period": 6,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Neodymium"
+  },
+  {
+    "name": "Promethium",
+    "number": 61,
+    "symbol": "Pm",
+    "period": 6,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Promethium"
+  },
+  {
+    "name": "Samarium",
+    "number": 62,
+    "symbol": "Sm",
+    "period": 6,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Samarium"
+  },
+  {
+    "name": "Europium",
+    "number": 63,
+    "symbol": "Eu",
+    "period": 6,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Europium"
+  },
+  {
+    "name": "Gadolinium",
+    "number": 64,
+    "symbol": "Gd",
+    "period": 6,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Gadolinium"
+  },
+  {
+    "name": "Terbium",
+    "number": 65,
+    "symbol": "Tb",
+    "period": 6,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Terbium"
+  },
+  {
+    "name": "Dysprosium",
+    "number": 66,
+    "symbol": "Dy",
+    "period": 6,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Dysprosium"
+  },
+  {
+    "name": "Holmium",
+    "number": 67,
+    "symbol": "Ho",
+    "period": 6,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Holmium"
+  },
+  {
+    "name": "Erbium",
+    "number": 68,
+    "symbol": "Er",
+    "period": 6,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Erbium"
+  },
+  {
+    "name": "Thulium",
+    "number": 69,
+    "symbol": "Tm",
+    "period": 6,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Thulium"
+  },
+  {
+    "name": "Ytterbium",
+    "number": 70,
+    "symbol": "Yb",
+    "period": 6,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Ytterbium"
+  },
+  {
+    "name": "Lutetium",
+    "number": 71,
+    "symbol": "Lu",
+    "period": 6,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Lutetium"
+  },
+  {
+    "name": "Hafnium",
+    "number": 72,
+    "symbol": "Hf",
+    "period": 6,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Hafnium"
+  },
+  {
+    "name": "Tantalum",
+    "number": 73,
+    "symbol": "Ta",
+    "period": 6,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Tantalum"
+  },
+  {
+    "name": "Tungsten",
+    "number": 74,
+    "symbol": "W",
+    "period": 6,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Tungsten"
+  },
+  {
+    "name": "Rhenium",
+    "number": 75,
+    "symbol": "Re",
+    "period": 6,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Rhenium"
+  },
+  {
+    "name": "Osmium",
+    "number": 76,
+    "symbol": "Os",
+    "period": 6,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Osmium"
+  },
+  {
+    "name": "Iridium",
+    "number": 77,
+    "symbol": "Ir",
+    "period": 6,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Iridium"
+  },
+  {
+    "name": "Platinum",
+    "number": 78,
+    "symbol": "Pt",
+    "period": 6,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Platinum"
+  },
+  {
+    "name": "Gold",
+    "number": 79,
+    "symbol": "Au",
+    "period": 6,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Gold"
+  },
+  {
+    "name": "Mercury",
+    "number": 80,
+    "symbol": "Hg",
+    "period": 6,
+    "phase": "Liquid",
+    "source": "https://en.wikipedia.org/wiki/Mercury (Element)"
+  },
+  {
+    "name": "Thallium",
+    "number": 81,
+    "symbol": "Tl",
+    "period": 6,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Thallium"
+  },
+  {
+    "name": "Lead",
+    "number": 82,
+    "symbol": "Pb",
+    "period": 6,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Lead_(element)"
+  },
+  {
+    "name": "Bismuth",
+    "number": 83,
+    "symbol": "Bi",
+    "period": 6,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Bismuth"
+  },
+  {
+    "name": "Polonium",
+    "number": 84,
+    "symbol": "Po",
+    "period": 6,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Polonium"
+  },
+  {
+    "name": "Astatine",
+    "number": 85,
+    "symbol": "At",
+    "period": 6,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Astatine"
+  },
+  {
+    "name": "Radon",
+    "number": 86,
+    "symbol": "Rn",
+    "period": 6,
+    "phase": "Gas",
+    "source": "https://en.wikipedia.org/wiki/Radon"
+  },
+  {
+    "name": "Francium",
+    "number": 87,
+    "symbol": "Fr",
+    "period": 7,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Francium"
+  },
+  {
+    "name": "Radium",
+    "number": 88,
+    "symbol": "Ra",
+    "period": 7,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Radium"
+  },
+  {
+    "name": "Actinium",
+    "number": 89,
+    "symbol": "Ac",
+    "period": 7,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Actinium"
+  },
+  {
+    "name": "Thorium",
+    "number": 90,
+    "symbol": "Th",
+    "period": 7,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Thorium"
+  },
+  {
+    "name": "Protactinium",
+    "number": 91,
+    "symbol": "Pa",
+    "period": 7,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Protactinium"
+  },
+  {
+    "name": "Uranium",
+    "number": 92,
+    "symbol": "U",
+    "period": 7,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Uranium"
+  },
+  {
+    "name": "Neptunium",
+    "number": 93,
+    "symbol": "Np",
+    "period": 7,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Neptunium"
+  },
+  {
+    "name": "Plutonium",
+    "number": 94,
+    "symbol": "Pu",
+    "period": 7,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Plutonium"
+  },
+  {
+    "name": "Americium",
+    "number": 95,
+    "symbol": "Am",
+    "period": 7,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Americium"
+  },
+  {
+    "name": "Curium",
+    "number": 96,
+    "symbol": "Cm",
+    "period": 7,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Curium"
+  },
+  {
+    "name": "Berkelium",
+    "number": 97,
+    "symbol": "Bk",
+    "period": 7,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Berkelium"
+  },
+  {
+    "name": "Californium",
+    "number": 98,
+    "symbol": "Cf",
+    "period": 7,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Californium"
+  },
+  {
+    "name": "Einsteinium",
+    "number": 99,
+    "symbol": "Es",
+    "period": 7,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Einsteinium"
+  },
+  {
+    "name": "Fermium",
+    "number": 100,
+    "symbol": "Fm",
+    "period": 7,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Fermium"
+  },
+  {
+    "name": "Mendelevium",
+    "number": 101,
+    "symbol": "Md",
+    "period": 7,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Mendelevium"
+  },
+  {
+    "name": "Nobelium",
+    "number": 102,
+    "symbol": "No",
+    "period": 7,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Nobelium"
+  },
+  {
+    "name": "Lawrencium",
+    "number": 103,
+    "symbol": "Lr",
+    "period": 7,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Lawrencium"
+  },
+  {
+    "name": "Rutherfordium",
+    "number": 104,
+    "symbol": "Rf",
+    "period": 7,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Rutherfordium"
+  },
+  {
+    "name": "Dubnium",
+    "number": 105,
+    "symbol": "Db",
+    "period": 7,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Dubnium"
+  },
+  {
+    "name": "Seaborgium",
+    "number": 106,
+    "symbol": "Sg",
+    "period": 7,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Seaborgium"
+  },
+  {
+    "name": "Bohrium",
+    "number": 107,
+    "symbol": "Bh",
+    "period": 7,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Bohrium"
+  },
+  {
+    "name": "Hassium",
+    "number": 108,
+    "symbol": "Hs",
+    "period": 7,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Hassium"
+  },
+  {
+    "name": "Meitnerium",
+    "number": 109,
+    "symbol": "Mt",
+    "period": 7,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Meitnerium"
+  },
+  {
+    "name": "Darmstadtium",
+    "number": 110,
+    "symbol": "Ds",
+    "period": 7,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Darmstadtium"
+  },
+  {
+    "name": "Roentgenium",
+    "number": 111,
+    "symbol": "Rg",
+    "period": 7,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Roentgenium"
+  },
+  {
+    "name": "Copernicium",
+    "number": 112,
+    "symbol": "Cn",
+    "period": 7,
+    "phase": "Liquid",
+    "source": "https://en.wikipedia.org/wiki/Copernicium"
+  },
+  {
+    "name": "Nihonium",
+    "number": 113,
+    "symbol": "Nh",
+    "period": 7,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Ununtrium"
+  },
+  {
+    "name": "Flerovium",
+    "number": 114,
+    "symbol": "Fl",
+    "period": 7,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Flerovium"
+  },
+  {
+    "name": "Moscovium",
+    "number": 115,
+    "symbol": "Mc",
+    "period": 7,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Ununpentium"
+  },
+  {
+    "name": "Livermorium",
+    "number": 116,
+    "symbol": "Lv",
+    "period": 7,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Livermorium"
+  },
+  {
+    "name": "Tennessine",
+    "number": 117,
+    "symbol": "Ts",
+    "period": 7,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Tennessine"
+  },
+  {
+    "name": "Oganesson",
+    "number": 118,
+    "symbol": "Og",
+    "period": 7,
+    "phase": "Solid",
+    "source": "https://en.wikipedia.org/wiki/Oganesson"
+  }
+]
