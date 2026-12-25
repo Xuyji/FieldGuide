@@ -1,0 +1,81 @@
+type,kind,question,answer,gold
+reworded,number,Where does calcium fall in the numbered order of the elements?,20,E020
+reworded,number,"How large is the positive charge of a nickel nucleus, counted in protons?",28,E028
+reworded,number,Give me the Z value of uranium.,92,E092
+reworded,number,Chlorine sits at which position in the periodic table?,17,E017
+reworded,number,"If I count up from hydrogen, which number is cobalt?",27,E027
+reworded,symbol,What do chemists write for manganese?,Mn,E025
+reworded,symbol,How would you shorten silicon in a chemical formula?,Si,E014
+reworded,symbol,Which letters stand for cadmium?,Cd,E048
+reworded,symbol,I need the one or two letter code for barium.,Ba,E056
+reworded,symbol,What is the abbreviation for strontium?,Sr,E038
+reworded,period,Which horizontal line of the table is aluminium on?,3,E013
+reworded,period,How many rows down is cesium?,6,E055
+reworded,period,Radon belongs to which period?,6,E086
+reworded,period,What row would I look in to find lithium?,2,E003
+reworded,period,Which period has selenium in it?,4,E034
+reworded,phase,"Would a sample of nitrogen at room temperature be a solid, a liquid or a gas?",gas,E007
+reworded,phase,In what form does sulfur exist under normal conditions?,solid,E016
+reworded,phase,"Is fluorine gaseous, liquid or solid?",gas,E009
+reworded,phase,"Does carbon come as a solid, liquid or gas?",solid,E006
+reworded,phase,Under normal conditions is hydrogen a gas or a liquid?,gas,E001
+reworded,by_number,Which element is 42nd in the periodic table?,Molybdenum,E042
+reworded,by_number,A nucleus with 24 protons belongs to what?,Chromium,E024
+reworded,by_number,What do you get with ninety protons?,Thorium,E090
+reworded,by_number,Name element number 77.,Iridium,E077
+reworded,by_number,Z is 45. Which element is that?,Rhodium,E045
+reworded,by_symbol,What is Be short for?,Beryllium,E004
+reworded,by_symbol,Pd is written on a label. Which metal is it?,Palladium,E046
+reworded,by_symbol,Which element do we abbreviate as V?,Vanadium,E023
+reworded,by_symbol,"On a periodic table, what does the box marked Ge contain?",Germanium,E032
+reworded,by_symbol,What is the English name for the element written Sc?,Scandium,E021
+misspelled,number,What is the atomic number of oxgyen?,8,E008
+misspelled,number,How many protons does a copepr atom have?,29,E029
+misspelled,number,What atomic number does zicronium have?,40,E040
+misspelled,number,What is the atomic number of tugnsten?,74,E074
+misspelled,number,How many protons are in a xeonn nucleus?,54,E054
+misspelled,symbol,What is the chemical symbol for soidum?,Na,E011
+misspelled,symbol,Which symbol represents godl?,Au,E079
+misspelled,symbol,What is the symbol for poatssium?,K,E019
+misspelled,symbol,How is anitmony abbreviated on the periodic table?,Sb,E051
+misspelled,symbol,What chemical symbol stands for leda?,Pb,E082
+misspelled,period,Which period is mangesium in?,3,E012
+misspelled,period,What is the period of ioidne?,5,E053
+misspelled,period,Which row of the periodic table contains neno?,2,E010
+misspelled,period,What period does pltainum belong to?,6,E078
+misspelled,period,In which period is tiatnium found?,4,E022
+misspelled,phase,What is the phase of mecrury?,liquid,E080
+misspelled,phase,What state of matter is arogn at room temperature?,gas,E018
+misspelled,phase,Is brmoine a solid liquid or gas at room temperature?,liquid,E035
+misspelled,phase,What is the physical state of zicn?,solid,E030
+misspelled,phase,Which phase is listed for heilum?,gas,E002
+unanswerable,none,What is the melting point of iron?,,
+unanswerable,none,What is the boiling point of mercury?,,
+unanswerable,none,How dense is gold?,,
+unanswerable,none,Who discovered radium?,,
+unanswerable,none,When was oxygen discovered?,,
+unanswerable,none,What color is copper?,,
+unanswerable,none,How many neutrons are in the most common form of helium?,,
+unanswerable,none,What is the atomic mass of sodium?,,
+unanswerable,none,What is the electronegativity of fluorine?,,
+unanswerable,none,Which group is chlorine in?,,
+unanswerable,none,How many valence electrons does magnesium have?,,
+unanswerable,none,What is silver used for?,,
+unanswerable,none,Is lead poisonous?,,
+unanswerable,none,Where does the name tungsten come from?,,
+unanswerable,none,How much does platinum cost?,,
+unanswerable,none,What is the half-life of uranium?,,
+unanswerable,none,Is neon a noble gas?,,
+unanswerable,none,What is the crystal structure of titanium?,,
+unanswerable,none,Which element is the most abundant in the Earth's crust?,,
+unanswerable,none,Which acid contains sulfur and is used in car batteries?,,
+unanswerable,none,Which element has atomic number 150?,,
+unanswerable,none,What is the symbol for vibranium?,,
+unanswerable,none,Which element has the symbol Xx?,,
+unanswerable,none,What period is bronze in?,,
+unanswerable,none,What is the atomic number of water?,,
+unanswerable,none,Who wrote Romeo and Juliet?,,
+unanswerable,none,What is the capital of France?,,
+unanswerable,none,How many days are in a leap year?,,
+unanswerable,none,What is the phase of the moon tonight?,,
+unanswerable,none,How do I reset my password?,,
